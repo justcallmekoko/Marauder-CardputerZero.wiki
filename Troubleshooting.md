@@ -1,0 +1,29 @@
+# Troubleshooting
+
+## A Wi-Fi collector will not start
+
+Open **WiFi → Setup → WiFi Adapter**, choose the intended interface, and inspect its monitor capability and current mode. Raw-frame discovery and filters need monitor mode. If the adapter carries a live connection or hotspot, use a different idle adapter or confirm that you intend to interrupt that connection. The Traffic Graph's **Adapter** source can read interface counters without monitor mode, but it is not a view of all RF channels.
+
+## A list or graph looks empty
+
+Check the tuned channel on the screen. Raw Frames starts on one channel; `Z`/`C` tunes manually and `H` enables hopping. Ensure list building is on if you expect Raw Frames to populate AP/station/probe lists. A display filter may hide captured frames without changing raw PCAP recording. An AP or station traffic filter stays on the target's relevant channel.
+
+## Bluetooth takes time to start or shows no devices
+
+Check **Device → Radio Setup** and **Bluetooth → Setup → Bluetooth Adapter**. Discovery needs the selected controller enabled and available. Bluetooth LE advertisers may transmit intermittently or rotate addresses. A device-specific signature filter only shows matching evidence; try Raw Advertisements to inspect the full received feed.
+
+## Wardrive shows devices but saves few or none
+
+The counters and CSV include only distinct observations made while GPS has a valid fix and a row was saved. A device seen before a fix is deliberately not counted or deduplicated, so it can be logged when seen again with a fix. Check **Location → GPS Status**. The 512-entry AP recon display limit does not cap wardrive logs.
+
+## Map tiles or points are missing
+
+Confirm a GPS fix, an installed map pack covering the current location, and the selected zoom. **Censor display On** intentionally hides tiles and plotted locations. In wardriving, points are placed at the Cardputer's location when a device was first observed with a fix, rather than at the transmitter's true position.
+
+## Upload appears to pause at 100%
+
+Transferred bytes can reach 100% while the service is still answering or processing a job. Check the phase, elapsed time, and final status. **Uploaded** is confirmed, **Queued** is still unconfirmed, and **Unavailable** during a credential check can indicate a network or service problem.
+
+## A PCAP import is missing
+
+USB PCAP import is currently a [draft preview](Recon-Sessions-and-PCAP-Import). It accepts classic `.pcap`, not `.pcapng`, at the drive root or `Marauder/pcap`. Physical USB import has not yet been validated on the test device.

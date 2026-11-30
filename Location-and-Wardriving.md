@@ -1,0 +1,25 @@
+# Location and wardriving
+
+## GPS
+
+Use **Device → Radio Setup** to enable a detected GPS receiver. **Location → GPS Status** shows receiver, fix, satellites, and coordinates. The top-bar GPS badge distinguishes Off, Wait, No data, Busy, a fix, or the number of satellites used when supplied. **GPS Track** records positions once per second while a fix is available. Disabling GPS or exiting releases the reader.
+
+## Remote ID
+
+**Location → Remote ID** detects supported Wi-Fi Beacon/NAN and Bluetooth LE Remote ID broadcasts. Either radio can collect alone. The live list shows aircraft identity, transport, Wi-Fi channel when known, signal, and distance when the Cardputer has a fresh GPS fix. Select an aircraft for Information and passive Fox hunt. The map centers on the Cardputer, shows reported aircraft positions and recent paths, and prompts for GPS when no fix exists. It needs an actual aircraft broadcast; a quiet screen is not evidence that no aircraft is nearby.
+
+**Offline Maps** lets you choose an installed style and zoom or download an optional world, region, country, US state, or Around GPS tile pack. It shows estimated size and available storage. `Z`/`C` changes zoom, `Enter` downloads or selects, `Esc` pauses a download, and `Delete` asks before removing a pack. Large packs can take many minutes; partial downloads can resume. Tiles are used by Remote ID and the wardrive map. Outside pack coverage, the app reports that no tile is available. With **Censor display On**, tiles and plotted locations are hidden to avoid disclosing the operator's position.
+
+## Wardrive
+
+**Location → Wardrive** starts a session on entry. It visits supported channels using idle monitor-capable Wi-Fi adapters and also discovers Bluetooth devices through an enabled controller. Connected Wi-Fi or hotspot adapters are skipped. A valid GPS fix is required before a device is counted or saved: sightings without a fix are not added to the dedupe set, so they can be recorded later when GPS returns. The on-screen Wi-Fi, Bluetooth, and total counts represent unique saved observations for the session. The CSV count reports geotagged rows in the current log; it is separate from the capped AP recon list.
+
+Press `M` to cycle three views:
+
+1. **Feed**: large Wi-Fi, Bluetooth, and total counters above recent named or addressed devices.
+2. **Map**: Wi-Fi and Bluetooth sightings plotted at the Cardputer position where first observed, with a red GPS route and compact counters. This is the observer location, not a measured transmitter location.
+3. **Channels**: distribution of unique Wi-Fi APs by primary channel; Bluetooth is counted separately.
+
+`Enter` stops a session; pressing it again starts a new file and resets session counts. `Esc` stops and saves. **Location → Wardrive Settings** controls channel dwell, priority channels, and whether all idle adapters or only the selected adapter participate. With several adapters, supported channels are divided into blocks; priority channels get an extra visit. Temporary monitor sessions are restored when collection stops.
+
+Logs are CSV files under `~/Documents/Marauder/gps`. They include original identifiers, radio details, and precise coordinates. Censor display affects only the screen. Bluetooth rotating addresses may appear as more than one device. Open **Device → Files & Storage → Wardrive logs** to inspect or upload a log.
