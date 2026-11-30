@@ -26,4 +26,4 @@ Transferred bytes can reach 100% while the service is still answering or process
 
 ## A PCAP import is missing
 
-USB PCAP import is currently a [draft preview](Recon-Sessions-and-PCAP-Import). It accepts classic `.pcap`, not `.pcapng`, at the drive root or `Marauder/pcap`. Physical USB import has not yet been validated on the test device.
+Open **Device → Files & Storage → Recon sessions**, press `I`, then `R` if the drive was just inserted. The importer accepts classic `.pcap`, not `.pcapng`, at the drive root or `Marauder/pcap`; files over 4 GiB are not listed. See [Recon sessions and PCAP import](Recon-Sessions-and-PCAP-Import).

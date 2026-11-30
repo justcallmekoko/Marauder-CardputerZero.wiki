@@ -16,13 +16,17 @@
 
 ![Files and Storage menu](https://raw.githubusercontent.com/wiki/justcallmekoko/Marauder-CardputerZero/images/files-menu.png)
 
-**Saved captures** lists PCAP filename, size, and date. Select a file for details or press `Delete` and confirm to remove it. **Wardrive logs** lists CSV files and separate WiGLE and WDGWars upload states. `U` uploads the selected file to WiGLE, `W` to WDGWars, `B` to both, and `A` sends pending destinations across saved logs. Upload screens show file or batch progress. **Sent 100%** means bytes have been transferred; the app may still await a server response. **Uploaded** means confirmed; **Queued** means WDGWars processing was not yet confirmed. Deletion asks for confirmation.
+**Saved captures** lists PCAP filename, size, and date. Select a file for details, press `E` to export it to an attached USB drive's `Marauder/pcap` folder, or press `Delete` and confirm to remove it. Export replaces an existing file of the same name; stop recording before exporting. **Recon sessions** stores saved AP, station, probe, and Bluetooth inventories and can [import Wi-Fi PCAP from USB](Recon-Sessions-and-PCAP-Import).
 
-Files & Storage also includes screenshot destination, storage reserve, image cache, and offline map storage. Recording stops at the free-space reserve. Censoring does not rewrite existing files.
+**Wardrive logs** lists CSV files and separate WiGLE and WDGWars upload states. `U` uploads the selected file to WiGLE, `W` to WDGWars, `B` to both, and `A` sends pending destinations across saved logs. Upload screens show file or batch progress. **Sent 100%** means bytes have been transferred; the app may still await a server response. **Uploaded** means confirmed; **Queued** means WDGWars processing was not yet confirmed. Deletion asks for confirmation.
+
+**Portal HTML** is a local file browser and USB importer. Press `I` to choose a drive, browse `.html` files in its root, mark individual files with `Enter`, and import marked files with `I` or all with `A`. Import progress appears on screen; `Esc` cancels. Local files can be inspected or deleted. This manages HTML assets; it does not mean the unavailable Evil Portal attack is implemented.
+
+Files & Storage also includes screenshot destination, free-space reserve (64 MiB by default), and image cache. Press `PRSC` to save a screenshot. Recording stops at the free-space reserve. Censoring does not rewrite existing files.
 
 ## Accounts and uploads
 
-**Accounts and uploads** stores a WiGLE API name/token and WDGWars API key in owner-only configuration files. Use the credential checks in that menu to see Valid, Invalid, or Unavailable. An active network connection is needed. Upload policy defaults to Manual; a trusted Wi-Fi profile can restrict manual uploads to that profile. Uploads remain user-triggered under either policy.
+**Accounts and uploads** stores a WiGLE API name/token and WDGWars API key in owner-only configuration files. Enter them on the Cardputer or choose **Import credentials**. For USB import, put one value in each applicable file at the drive root: `wigle_api_name`, `wigle_token_key`, and `wdg_wars_api_key`. The app shows found fields and lets you mark which to import. Remove or securely erase the USB copies after use. Use the credential checks in the menu to see Valid, Invalid, or Unavailable. An active network connection is needed. Upload policy defaults to Manual; a trusted Wi-Fi profile can restrict manual uploads to that profile. Uploads remain user-triggered under either policy.
 
 Never include API credentials in a screenshot, issue, or wiki page. The saved wardrive CSV contains precise locations even when displayed values were masked.
 

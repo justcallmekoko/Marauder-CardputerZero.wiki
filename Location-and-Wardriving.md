@@ -2,7 +2,7 @@
 
 ## GPS
 
-Use **Device → Radio Setup** to enable a detected GPS receiver. **Location → GPS Status** shows receiver, fix, satellites, and coordinates. The top-bar GPS badge distinguishes Off, Wait, No data, Busy, a fix, or the number of satellites used when supplied. **GPS Track** records positions once per second while a fix is available. Disabling GPS or exiting releases the reader.
+Use **Device → Radio Setup** to enable a detected GPS receiver. **Location → GPS Status** shows receiver, fix, satellites, and coordinates. The top-bar GPS badge distinguishes Off, Wait, No data, Busy, a fix, or the number of satellites used when supplied. **GPS Track** records positions once per second while a fix is available. Track files are `track_*.csv` under `~/Documents/Marauder/gps` with `utc,latitude,longitude` columns. Disabling GPS or exiting releases the reader.
 
 ## Remote ID
 
@@ -22,4 +22,4 @@ Press `M` to cycle three views:
 
 `Enter` stops a session; pressing it again starts a new file and resets session counts. `Esc` stops and saves. **Location → Wardrive Settings** controls channel dwell, priority channels, and whether all idle adapters or only the selected adapter participate. With several adapters, supported channels are divided into blocks; priority channels get an extra visit. Temporary monitor sessions are restored when collection stops.
 
-Logs are CSV files under `~/Documents/Marauder/gps`. They include original identifiers, radio details, and precise coordinates. Censor display affects only the screen. Bluetooth rotating addresses may appear as more than one device. Open **Device → Files & Storage → Wardrive logs** to inspect or upload a log.
+Wardrive logs are `wardrive_*.csv` under `~/Documents/Marauder/gps`. Each row has UTC time, radio type, address, name, channel, RSSI, security, Bluetooth address type, latitude, longitude, and observed frequency. This is the app's local format. WiGLE upload converts it to WiGLE 1.6 and identifies the hardware as CardputerZero with Marauder as the brand; the original CSV remains unchanged. The file contains original identifiers and precise coordinates even with Censor display enabled. Bluetooth rotating addresses may appear as more than one device. Open **Device → Files & Storage → Wardrive logs** to inspect or upload a log.
