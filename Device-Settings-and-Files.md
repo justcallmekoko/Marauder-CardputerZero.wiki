@@ -14,11 +14,9 @@
 
 ## Files and storage
 
-**0.6.82 test build (draft [PR #20](https://github.com/justcallmekoko/Marauder-CardputerZero/pull/20)):** In **Saved captures**, `E` exports the selected PCAP and `A` exports all listed PCAPs. Choose a USB drive, then press `O` to cycle the same-name rule: **Skip** (default), **Rename** with a numbered suffix, or **Replace**. The screen shows completed files and copied bytes. `Esc` cancels. This build is installed on the test Cardputer; the behavior is not yet merged into `main`.
-
 ![Files and Storage menu](https://raw.githubusercontent.com/wiki/justcallmekoko/Marauder-CardputerZero/images/files-menu.png)
 
-**Saved captures** lists PCAP filename, size, and date. Select a file for details, press `E` to export it to an attached USB drive's `Marauder/pcap` folder, or press `Delete` and confirm to remove it. Export replaces an existing file of the same name; stop recording before exporting. **Recon sessions** stores saved AP, station, probe, and Bluetooth inventories and can [import Wi-Fi PCAP from USB](Recon-Sessions-and-PCAP-Import).
+**Saved captures** lists PCAP filename, size, and date. Press `E` to export one file or `A` to export all files to an attached USB drive's `Marauder/pcap` folder. On the drive picker, `O` cycles the same-name rule: **Skip** (default), **Rename** with a numbered suffix, or **Replace**. The screen shows completed files and copied bytes; `Esc` cancels. Stop recording before exporting. Press `Delete` and confirm to remove a capture. **Recon sessions** stores saved AP, station, probe, and Bluetooth inventories and can [import Wi-Fi PCAP from USB](Recon-Sessions-and-PCAP-Import).
 
 **Wardrive logs** lists CSV files and separate WiGLE and WDGWars upload states. `U` uploads the selected file to WiGLE, `W` to WDGWars, `B` to both, and `A` sends pending destinations across saved logs. Upload screens show file or batch progress. **Sent 100%** means bytes have been transferred; the app may still await a server response. **Uploaded** means confirmed; **Queued** means WDGWars processing was not yet confirmed. Deletion asks for confirmation.
 
