@@ -14,6 +14,8 @@
 
 ## Files and storage
 
+**0.6.82 test build (draft [PR #20](https://github.com/justcallmekoko/Marauder-CardputerZero/pull/20)):** In **Saved captures**, `E` exports the selected PCAP and `A` exports all listed PCAPs. Choose a USB drive, then press `O` to cycle the same-name rule: **Skip** (default), **Rename** with a numbered suffix, or **Replace**. The screen shows completed files and copied bytes. `Esc` cancels. This build is installed on the test Cardputer; the behavior is not yet merged into `main`.
+
 ![Files and Storage menu](https://raw.githubusercontent.com/wiki/justcallmekoko/Marauder-CardputerZero/images/files-menu.png)
 
 **Saved captures** lists PCAP filename, size, and date. Select a file for details, press `E` to export it to an attached USB drive's `Marauder/pcap` folder, or press `Delete` and confirm to remove it. Export replaces an existing file of the same name; stop recording before exporting. **Recon sessions** stores saved AP, station, probe, and Bluetooth inventories and can [import Wi-Fi PCAP from USB](Recon-Sessions-and-PCAP-Import).

@@ -15,6 +15,8 @@ The bottom strip gives shortcuts for the current screen. The **HELP** key opens 
 | Remote ID | `F`/`X` selects an aircraft, action, or tab; `Enter` opens its actions. |
 | Wardrive | `M` cycles Feed, Map, Channels, and Radio blocks. In Radio blocks, `Z`/`C` changes adapter and `F`/`X` pages channel blocks. `Enter` stops or starts a session. |
 | Saved captures | `F`/`X` browses, `Enter` shows file details, `E` exports to USB, `Del` asks to delete, `P` starts or stops Wi-Fi PCAP recording. |
+
+In the **0.6.82 test build** ([draft PR #20](https://github.com/justcallmekoko/Marauder-CardputerZero/pull/20)), Saved captures also uses `A` for **Export all**. On the USB drive picker, `O` cycles **Skip**, **Rename**, and **Replace** for same-name files. `Esc` cancels an active export.
 | Wardrive logs | `U` uploads the selected log to WiGLE, `W` to WDGWars, `B` to both, `A` uploads pending logs, `Del` asks to delete. |
 | Offline Maps | `F`/`X` browses packs, `Z`/`C` changes zoom, `Enter` downloads/resumes/selects, `Del` asks to remove a pack. |
 | System Info | `F`/`X` changes page, `D` shows details or summary, `C`/`Enter` refreshes. |
