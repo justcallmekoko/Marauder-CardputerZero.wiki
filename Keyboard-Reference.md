@@ -1,0 +1,22 @@
+# Keyboard reference
+
+The bottom strip gives shortcuts for the current screen. The **HELP** key opens contextual help where available. The printed arrow keys are `F` up, `X` down, `Z` left, and `C` right; `Enter` selects and `Esc` goes back. Menu selection wraps around at the edges. At the launcher, `Esc` opens an exit confirmation.
+
+| Screen | Keys |
+| --- | --- |
+| Four-tile menus | `F`/`X` and `Z`/`C` move between tiles; `Enter` opens. |
+| List menus | `F`/`X` scroll; `Enter` opens or changes the selected item. |
+| Radio Setup | `F`/`X` chooses a detected radio, `Enter` enables or disables it, `D` refreshes the inventory. |
+| Wi-Fi adapter picker | `F`/`X` chooses an adapter, `C`/`Enter` selects it, `D` shows details, `M` toggles monitor mode when permitted. |
+| Wi-Fi discovery lists | `F`/`X` scrolls, `Enter` opens a result, `D` refreshes or changes the AP security page according to the screen. Search and sort controls appear in the screen's key strip. |
+| Raw Wi-Fi frames | `Z`/`C` tunes a supported channel, `H` toggles channel hopping, `B` toggles AP/station/probe list building, `T` opens frame filters, `Enter` opens observed APs, `D` opens observed stations. |
+| Bluetooth raw advertisements | `B` toggles list building, `T` opens filters, `L` opens observed devices, `Enter` pauses or opens the selected item according to focus. |
+| Traffic graph | `Z`/`C` tunes the monitor channel. |
+| Remote ID | `F`/`X` selects an aircraft, action, or tab; `Enter` opens its actions. |
+| Wardrive | `M` cycles Feed, Map, Channels, and Radio blocks. In Radio blocks, `Z`/`C` changes adapter and `F`/`X` pages channel blocks. `Enter` stops or starts a session. |
+| Saved captures | `F`/`X` browses, `Enter` shows file details, `E` exports to USB, `Del` asks to delete, `P` starts or stops Wi-Fi PCAP recording. |
+| Wardrive logs | `U` uploads the selected log to WiGLE, `W` to WDGWars, `B` to both, `A` uploads pending logs, `Del` asks to delete. |
+| Offline Maps | `F`/`X` browses packs, `Z`/`C` changes zoom, `Enter` downloads/resumes/selects, `Del` asks to remove a pack. |
+| System Info | `F`/`X` changes page, `D` shows details or summary, `C`/`Enter` refreshes. |
+
+`P` starts or stops **Wi-Fi** PCAP recording from supported screens; a `REC` badge shows when it is active. It does not record Bluetooth advertisements. `PRSC` saves a screenshot. In live Wi-Fi or Bluetooth discovery, `V` saves the current recon inventory. Some keys change meaning with focus or an open dialog; follow the screen's key strip or HELP panel.

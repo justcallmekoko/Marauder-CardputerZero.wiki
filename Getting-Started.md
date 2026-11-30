@@ -1,6 +1,6 @@
 # Getting started
 
-The launcher has **WiFi**, **Bluetooth**, **Location**, and **Device** tiles. Use the printed arrow keys: `Z` left, `C` right, `F` up, and `X` down. `Enter` opens the highlighted item. `Esc` goes back. Menus wrap from last to first. At the launcher, `Esc` asks for confirmation before exit.
+The launcher has **WiFi**, **Bluetooth**, **Location**, and **Device** tiles. Use the printed arrow keys: `Z` left, `C` right, `F` up, and `X` down. `Enter` opens the highlighted item. `Esc` goes back. Menus wrap from last to first. At the launcher, `Esc` asks for confirmation before exit. See the [keyboard reference](Keyboard-Reference) for shortcuts on collection screens.
 
 ![Marauder launcher](https://raw.githubusercontent.com/wiki/justcallmekoko/Marauder-CardputerZero/images/launcher.png)
 
