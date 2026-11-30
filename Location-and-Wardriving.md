@@ -12,15 +12,25 @@ Use **Device → Radio Setup** to enable a detected GPS receiver. **Location →
 
 ## Wardrive
 
+![Privacy-edited photo of the wardrive feed](https://raw.githubusercontent.com/wiki/justcallmekoko/Marauder-CardputerZero/images/wardrive-feed-redacted.png)
+
+*Device photo from an earlier build, edited to mask SSIDs and MAC addresses. Current count behavior is described below.*
+
 **Location → Wardrive** starts a session on entry. It visits supported channels using idle monitor-capable Wi-Fi adapters and also discovers Bluetooth devices through an enabled controller. Connected Wi-Fi or hotspot adapters are skipped. A valid GPS fix is required before a device is counted or saved: sightings without a fix are not added to the dedupe set, so they can be recorded later when GPS returns. The on-screen Wi-Fi, Bluetooth, and total counts represent unique saved observations for the session. The CSV count reports geotagged rows in the current log; it is separate from the capped AP recon list.
 
 Press `M` to cycle four views:
 
 1. **Feed**: large Wi-Fi, Bluetooth, and total counters above recent named or addressed devices.
 2. **Map**: Wi-Fi and Bluetooth sightings plotted at the Cardputer position where first observed, with a red GPS route and compact counters. This is the observer location, not a measured transmitter location.
+
+   ![Privacy-edited photo of the wardrive map](https://raw.githubusercontent.com/wiki/justcallmekoko/Marauder-CardputerZero/images/wardrive-map-redacted.png)
+
+   *Device photo from an earlier build; the map geography was replaced for privacy. Current counts and controls may differ.*
 3. **Channels**: distribution of unique Wi-Fi APs by primary channel; Bluetooth is counted separately.
 4. **Radio blocks**: each active Wi-Fi adapter and the channels assigned to it. `Z`/`C` switches adapters; `F`/`X` pages through its channel blocks. A priority marker means some channels receive extra visits.
 
 `Enter` stops a session; pressing it again starts a new file and resets session counts. `Esc` stops and saves. **Location → Wardrive Settings** controls channel dwell, priority channels, and whether all idle adapters or only the selected adapter participate. With several adapters, supported channels are divided into blocks; priority channels get an extra visit. Temporary monitor sessions are restored when collection stops.
+
+To upload a completed log, first [set up WiGLE or WDGWars credentials](Wardrive-Upload-Setup), then open **Device → Files & Storage → Wardrive logs**. Uploads are manual and show separate service status. For a missing count or map point, see [Troubleshooting](Troubleshooting).
 
 Wardrive logs are `wardrive_*.csv` under `~/Documents/Marauder/gps`. Each row has UTC time, radio type, address, name, channel, RSSI, security, Bluetooth address type, latitude, longitude, and observed frequency. This is the app's local format. WiGLE upload converts it to WiGLE 1.6 and identifies the hardware as CardputerZero with Marauder as the brand; the original CSV remains unchanged. The file contains original identifiers and precise coordinates even with Censor display enabled. Bluetooth rotating addresses may appear as more than one device. Open **Device → Files & Storage → Wardrive logs** to inspect or upload a log.

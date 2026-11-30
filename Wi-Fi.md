@@ -6,6 +6,8 @@ Wi-Fi groups **Discover**, **Monitor**, **Attacks**, and **Setup**. Select an ad
 
 ## Discover
 
+See [Read discovery results](Reading-Discovery-Results) for what AP, station, vendor, and handshake indicators do and do not establish.
+
 **Access Points** populates as raw frames arrive. Its header shows the tuned channel. Select an AP for Information, **Observed clients**, Traffic filter, passive Fox hunt, and available target actions. Information includes ESSID, BSSID, channel, vendor when known, RSSI, frame counts, advertised security, and EAPOL handshake/PMKID sightings. `D` cycles overview, authentication, and encryption pages. The security interpreter reads advertised WPA/RSN methods, ciphers, protected-management-frame flags, and related elements; it does not establish what a particular client negotiated. A reported handshake is based on observed frame metadata; it does not verify a MIC or guarantee a saved PCAP.
 
 **Stations** includes devices seen sending probe requests, authentication or association requests, or client data, even when no AP association was observed. Its information screen shows the evidence and any observed AP. The AP's client list is based on observed frames; proximity and a few packets cannot prove a live connection. Station RSSI comes from frames that station transmitted. `S` searches, `O` sorts, and `F`/`X` scrolls continuously.

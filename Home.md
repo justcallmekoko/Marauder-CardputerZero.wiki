@@ -13,8 +13,11 @@ Marauder is a keyboard-driven Wi-Fi, Bluetooth, GPS, and wardriving app for the 
 - [Wi-Fi](Wi-Fi): discovery, capture, PCAP recording, traffic views, and device actions.
 - [Bluetooth](Bluetooth): adapter selection, advertisements, filters, and fox hunt.
 - [Location and wardriving](Location-and-Wardriving): GPS, Remote ID, offline maps, and wardrive views.
+- [Wardrive upload setup](Wardrive-Upload-Setup): credentials, checks, and WiGLE/WDGWars upload status.
+- [Reading discovery results](Reading-Discovery-Results): AP and station evidence, search, and saved lists.
 - [Device settings and files](Device-Settings-and-Files): radio, display, storage, accounts, captures, and uploads.
 - [Recon sessions and PCAP import](Recon-Sessions-and-PCAP-Import): save device inventories and rebuild them from a USB capture.
 - [Troubleshooting](Troubleshooting): common setup and collection problems.
+- [About and licensing](About-and-Licensing): project, owner, and third-party notices.
 
 The app is still in development. A detected fingerprint is a clue, not proof of a device's identity. Captured PCAPs and GPS logs contain original data even when the screen is censored. Use radio tools only where you are authorized to test.

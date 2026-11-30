@@ -26,6 +26,8 @@ Files & Storage also includes screenshot destination, free-space reserve (64 MiB
 
 ## Accounts and uploads
 
+For a step-by-step setup and upload walkthrough, see [Set up wardrive uploads](Wardrive-Upload-Setup).
+
 **Accounts and uploads** stores a WiGLE API name/token and WDGWars API key in owner-only configuration files. Enter them on the Cardputer or choose **Import credentials**. For USB import, put one value in each applicable file at the drive root: `wigle_api_name`, `wigle_token_key`, and `wdg_wars_api_key`. The app shows found fields and lets you mark which to import. Remove or securely erase the USB copies after use. Use the credential checks in the menu to see Valid, Invalid, or Unavailable. An active network connection is needed. Upload policy defaults to Manual; a trusted Wi-Fi profile can restrict manual uploads to that profile. Uploads remain user-triggered under either policy.
 
 Never include API credentials in a screenshot, issue, or wiki page. The saved wardrive CSV contains precise locations even when displayed values were masked.
