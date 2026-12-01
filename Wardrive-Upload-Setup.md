@@ -15,6 +15,12 @@ For USB import, create plain-text files named `wigle_api_name`, `wigle_token_key
 
 1. Connect the Cardputer to a network. Under **Device → Accounts & Uploads**, run **Check WiGLE login** or **Check WDGWars key**. **Valid** confirms the saved credential; **Invalid** means the service rejected it; **Unavailable** can mean the service or network could not be reached.
 2. Open **Device → Files & Storage → Wardrive logs**. Select a `wardrive_*.csv` file and press `Enter` for its size, date, and separate upload states.
+
+   ![Wardrive log browser with separate WiGLE and WDGWars states](https://raw.githubusercontent.com/wiki/justcallmekoko/Marauder-CardputerZero/images/wardrive-logs-list.png)
+
+   ![Details for a previously uploaded wardrive log](https://raw.githubusercontent.com/wiki/justcallmekoko/Marauder-CardputerZero/images/wardrive-log-detail.png)
+
+   *These screenshots show saved log metadata and confirmed upload states; no credential or row contents are shown.*
 3. Press `U` to send that file to WiGLE, `W` to WDGWars, or `B` to both. Press `A` to send all pending service destinations across saved logs. Confirm the action when prompted.
 4. Follow the transfer and batch progress. **Sent 100%** means the bytes reached the server, while the app may still be waiting for a response. **Uploaded** is confirmed. **Queued** means WDGWars accepted a job whose processing is not yet confirmed; it is not counted as a confirmed upload.
 

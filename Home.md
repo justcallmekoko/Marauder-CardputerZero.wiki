@@ -1,6 +1,6 @@
 # Marauder for Cardputer Zero
 
-Marauder is a keyboard-driven Wi-Fi, Bluetooth, GPS, and wardriving app for the Cardputer Zero. This guide covers the current app, including saved recon sessions and USB PCAP import merged in [PR #19](https://github.com/justcallmekoko/Marauder-CardputerZero/pull/19).
+Marauder is a keyboard-driven Wi-Fi, Bluetooth, GPS, and wardriving app for the Cardputer Zero. This guide covers the current app and its test packages. Screenshots labeled **0.6.84 preview** show the installed test build from [draft PR #22](https://github.com/justcallmekoko/Marauder-CardputerZero/pull/22); those controls may differ from the main branch until that PR is merged.
 
 ![Four-tile Marauder launcher](https://raw.githubusercontent.com/wiki/justcallmekoko/Marauder-CardputerZero/images/launcher.png)
 

@@ -8,9 +8,25 @@ Wi-Fi groups **Discover**, **Monitor**, **Attacks**, and **Setup**. Select an ad
 
 See [Read discovery results](Reading-Discovery-Results) for what AP, station, vendor, and handshake indicators do and do not establish.
 
-**Access Points** populates as raw frames arrive. Its header shows the tuned channel. Select an AP for Information, **Observed clients**, Traffic filter, passive Fox hunt, and available target actions. Information includes ESSID, BSSID, channel, vendor when known, RSSI, frame counts, advertised security, and EAPOL handshake/PMKID sightings. `D` cycles overview, authentication, and encryption pages. The security interpreter reads advertised WPA/RSN methods, ciphers, protected-management-frame flags, and related elements; it does not establish what a particular client negotiated. A reported handshake is based on observed frame metadata; it does not verify a MIC or guarantee a saved PCAP.
+**Access Points** populates as raw frames arrive. Its header shows the tuned channel. In the **0.6.84 preview**, an existing list opens without restarting collection; an empty list starts collecting, and `D` clears the list and starts a new scan. Press `I` or the printed **HELP** key for a scrolling guide to every action on the current screen.
 
-**Stations** includes devices seen sending probe requests, authentication or association requests, or client data, even when no AP association was observed. Its information screen shows the evidence and any observed AP. The AP's client list is based on observed frames; proximity and a few packets cannot prove a live connection. Station RSSI comes from frames that station transmitted. `S` searches, `O` sorts, and `F`/`X` scrolls continuously.
+![Censored access point list in the 0.6.84 test build](https://raw.githubusercontent.com/wiki/justcallmekoko/Marauder-CardputerZero/images/ap-list-censor.png)
+
+![Access point keyboard guide in the 0.6.84 test build](https://raw.githubusercontent.com/wiki/justcallmekoko/Marauder-CardputerZero/images/ap-key-guide.png)
+
+*0.6.84 preview screenshots with Censor display enabled. The visible name prefixes are from nearby networks; no coordinates or full addresses are shown.*
+
+Select an AP for Information, **Observed clients**, Traffic filter, passive Fox hunt, and available target actions.
+
+![Censored AP operations menu](https://raw.githubusercontent.com/wiki/justcallmekoko/Marauder-CardputerZero/images/ap-actions-censor.png)
+
+Information includes ESSID, BSSID, channel, vendor when known, RSSI, frame counts, advertised security, and EAPOL handshake/PMKID sightings. `D` cycles overview, authentication, and encryption pages. The security interpreter reads advertised WPA/RSN methods, ciphers, protected-management-frame flags, and related elements; it does not establish what a particular client negotiated. A reported handshake is based on observed frame metadata; it does not verify a MIC or guarantee a saved PCAP.
+
+![Censored AP information overview](https://raw.githubusercontent.com/wiki/justcallmekoko/Marauder-CardputerZero/images/ap-info-censor.png)
+
+![Advertised AP authentication details](https://raw.githubusercontent.com/wiki/justcallmekoko/Marauder-CardputerZero/images/ap-security-censor.png)
+
+**Stations** includes devices seen sending probe requests, authentication or association requests, or client data, even when no AP association was observed. Its information screen shows the evidence and any observed AP. The AP's client list is based on observed frames; proximity and a few packets cannot prove a live connection. Station RSSI comes from frames that station transmitted. `S` searches, `O` sorts, and `F`/`X` scrolls continuously. In the 0.6.84 preview, a populated station, probe-request, or Pineapple list also opens paused; `D` starts a fresh scan.
 
 **Probe Requests** lists requested SSIDs, including wildcard requests. **Pineapple Detector** lists candidates matching beacon fingerprints or multiple advertised SSIDs. Its clues do not prove that the hardware is a Wi-Fi Pineapple. **Remote ID** is under Location.
 
@@ -28,4 +44,6 @@ An AP or station **Traffic filter** pins the relevant channel and shows matching
 
 **Fox hunt** is a passive, channel-pinned signal view showing RSSI, freshness, sightings, and a strength trace. Only transmissions from the target refresh its signal. It is a relative guide, not a distance measurement.
 
-**Attacks** contains explicitly selected and confirmed tools, including bounded deauthentication and channel-switch announcements. Deauth can target selected observed clients or a broadcast address; Channel Switch sends spoofed beacons for selected observed APs on a different supported channel in the same band. Both are limited to three rounds and at most 16 selected targets. Kernel acceptance does not prove over-air delivery or client behavior. Protected management frames can prevent unprotected deauthentication from working. **Beacon Spam** and **Evil Portal** are unavailable placeholders. Use active tools only with authorization.
+**Attacks** contains explicitly selected and confirmed tools. From an AP's operations menu, choose **Deauthenticate** or **Channel switch** only after checking the AP identity and channel shown on screen. Review the tool's selected targets and confirmation screen before transmitting; `Esc` backs out without starting it. The result reports what the local radio accepted, not proof of delivery or client behavior.
+
+Deauth can address selected observed clients or a broadcast address. Channel Switch sends spoofed beacons for selected observed APs on a different supported channel in the same band. Both are limited to three rounds and at most 16 selected targets. Protected management frames can prevent unprotected deauthentication from working. **Beacon Spam** and **Evil Portal** are unavailable placeholders. Use active tools only with authorization.

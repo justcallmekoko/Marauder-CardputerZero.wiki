@@ -1,6 +1,8 @@
 # Keyboard reference
 
-The bottom strip gives shortcuts for the current screen. The **HELP** key opens contextual help where available. The printed arrow keys are `F` up, `X` down, `Z` left, and `C` right; `Enter` selects and `Esc` goes back. Menu selection wraps around at the edges. At the launcher, `Esc` opens an exit confirmation.
+The bottom strip gives shortcuts for the current screen. The **HELP** key opens contextual help where available. In the **0.6.84 preview**, `I` also opens a scrolling key guide on collection and device-list screens. The guide lists actions for that particular view; `F`/`X` scrolls it, and `I`, **HELP**, or `Esc` closes it without activating the underlying screen. The printed arrow keys are `F` up, `X` down, `Z` left, and `C` right; `Enter` selects and `Esc` goes back. Menu selection wraps around at the edges. At the launcher, `Esc` opens an exit confirmation.
+
+![Contextual AP-list keyboard guide in the 0.6.84 test build](https://raw.githubusercontent.com/wiki/justcallmekoko/Marauder-CardputerZero/images/ap-key-guide.png)
 
 | Screen | Keys |
 | --- | --- |
@@ -8,11 +10,11 @@ The bottom strip gives shortcuts for the current screen. The **HELP** key opens 
 | List menus | `F`/`X` scroll; `Enter` opens or changes the selected item. |
 | Radio Setup | `F`/`X` chooses a detected radio, `Enter` enables or disables it, `D` refreshes the inventory. |
 | Wi-Fi adapter picker | `F`/`X` chooses an adapter, `C`/`Enter` selects it, `D` shows details, `M` toggles monitor mode when permitted. |
-| Wi-Fi discovery lists | `F`/`X` scrolls, `Enter` opens a result, `D` refreshes or changes the AP security page according to the screen. Search and sort controls appear in the screen's key strip. |
+| Wi-Fi discovery lists | `F`/`X` scrolls; `Enter` opens a result; `S` searches and `O` sorts where shown. In the 0.6.84 preview, `D` clears the current list and starts a new scan; on AP information, `D` changes the security page. `I` opens the full key guide. |
 | Raw Wi-Fi frames | `Z`/`C` tunes a supported channel, `H` toggles channel hopping, `B` toggles AP/station/probe list building, `T` opens frame filters, `Enter` opens observed APs, `D` opens observed stations. |
 | Bluetooth raw advertisements | `B` toggles list building, `T` opens filters, `L` opens observed devices, `Enter` pauses or opens the selected item according to focus. |
 | Traffic graph | `Z`/`C` tunes the monitor channel. |
-| Remote ID | `F`/`X` selects an aircraft, action, or tab; `Enter` opens its actions. |
+| Remote ID | `F`/`X` selects an aircraft, action, or tab; `Enter` opens its actions. In the 0.6.84 preview, `D` starts a new detection scan and `I` opens the key guide. |
 | Wardrive | `M` cycles Feed, Map, Channels, and Radio blocks. In Radio blocks, `Z`/`C` changes adapter and `F`/`X` pages channel blocks. `Enter` stops or starts a session. |
 | Saved captures | `F`/`X` browses, `Enter` shows file details, `E` exports one file, `A` exports all, `Del` asks to delete, `P` starts or stops Wi-Fi PCAP recording. On the USB drive picker, `O` cycles Skip/Rename/Replace; `Esc` cancels an active export. |
 | Wardrive logs | `U` uploads the selected log to WiGLE, `W` to WDGWars, `B` to both, `A` uploads pending logs, `Del` asks to delete. |

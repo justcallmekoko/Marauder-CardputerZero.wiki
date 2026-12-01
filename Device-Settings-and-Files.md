@@ -20,6 +20,8 @@
 
 **Wardrive logs** lists CSV files and separate WiGLE and WDGWars upload states. `U` uploads the selected file to WiGLE, `W` to WDGWars, `B` to both, and `A` sends pending destinations across saved logs. Upload screens show file or batch progress. **Sent 100%** means bytes have been transferred; the app may still await a server response. **Uploaded** means confirmed; **Queued** means WDGWars processing was not yet confirmed. Deletion asks for confirmation.
 
+![Wardrive logs with per-service upload states](https://raw.githubusercontent.com/wiki/justcallmekoko/Marauder-CardputerZero/images/wardrive-logs-list.png)
+
 **Portal HTML** is a local file browser and USB importer. Press `I` to choose a drive, browse `.html` files in its root, mark individual files with `Enter`, and import marked files with `I` or all with `A`. Import progress appears on screen; `Esc` cancels. Local files can be inspected or deleted. This manages HTML assets; it does not mean the unavailable Evil Portal attack is implemented.
 
 Files & Storage also includes screenshot destination, free-space reserve (64 MiB by default), and image cache. Press `PRSC` to save a screenshot. Recording stops at the free-space reserve. Censoring does not rewrite existing files.
@@ -35,6 +37,10 @@ Never include API credentials in a screenshot, issue, or wiki page. The saved wa
 ## Background activity
 
 **Device → Activity** shows wardrive upload, PCAP export, and offline map jobs together. While a job runs, its row shows progress and the current file or phase. When it finishes, the row keeps the most recent result for this app session; long messages scroll so the full result can be read. `Esc` returns to the menu without changing the job. The top bar shows **UP**, **USB**, or **MAP** while one of these jobs runs, or **2+** when more than one runs. The idle PCAP **P** hint makes room for the activity badge; an active recording or PCAP error stays visible.
+
+![Device Activity screen with the three background-job rows](https://raw.githubusercontent.com/wiki/justcallmekoko/Marauder-CardputerZero/images/activity-screen.png)
+
+*Idle state shown; an active job replaces its row's idle text with progress and phase information.*
 
 An upload continues after leaving its screen. In the PCAP export picker, `Esc` cancels the export; on Offline Maps, `Esc` pauses a download. The Activity page reports those outcomes after the job finishes.
 
