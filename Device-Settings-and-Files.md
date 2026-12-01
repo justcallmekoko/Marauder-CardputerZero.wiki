@@ -2,7 +2,7 @@
 
 ![Device menu](https://raw.githubusercontent.com/wiki/justcallmekoko/Marauder-CardputerZero/images/device-menu.png)
 
-**Device** is a scrollable, grouped list for hardware, display, storage, accounts, and system information. `F`/`X` browses, `Enter` opens, and `Esc` returns. Follow the bottom key guide for screen-specific actions.
+**Device** is a scrollable, grouped list for hardware, display, storage, accounts, background activity, and system information. `F`/`X` browses, `Enter` opens, and `Esc` returns. Follow the bottom key guide for screen-specific actions.
 
 ## Hardware, display, and privacy
 
@@ -31,6 +31,12 @@ For a step-by-step setup and upload walkthrough, see [Set up wardrive uploads](W
 **Accounts and uploads** stores a WiGLE API name/token and WDGWars API key in owner-only configuration files. Enter them on the Cardputer or choose **Import credentials**. For USB import, put one value in each applicable file at the drive root: `wigle_api_name`, `wigle_token_key`, and `wdg_wars_api_key`. The app shows found fields and lets you mark which to import. Remove or securely erase the USB copies after use. Use the credential checks in the menu to see Valid, Invalid, or Unavailable. An active network connection is needed. Upload policy defaults to Manual; a trusted Wi-Fi profile can restrict manual uploads to that profile. Uploads remain user-triggered under either policy.
 
 Never include API credentials in a screenshot, issue, or wiki page. The saved wardrive CSV contains precise locations even when displayed values were masked.
+
+## Background activity
+
+**Device → Activity** shows wardrive upload, PCAP export, and offline map jobs together. While a job runs, its row shows progress and the current file or phase. When it finishes, the row keeps the most recent result for this app session; long messages scroll so the full result can be read. `Esc` returns to the menu without changing the job. The top bar shows **UP**, **USB**, or **MAP** while one of these jobs runs, or **2+** when more than one runs. The idle PCAP **P** hint makes room for the activity badge; an active recording or PCAP error stays visible.
+
+An upload continues after leaving its screen. In the PCAP export picker, `Esc` cancels the export; on Offline Maps, `Esc` pauses a download. The Activity page reports those outcomes after the job finishes.
 
 ## System information
 

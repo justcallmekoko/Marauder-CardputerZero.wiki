@@ -4,7 +4,7 @@ The launcher has **WiFi**, **Bluetooth**, **Location**, and **Device** tiles. Us
 
 ![Marauder launcher](https://raw.githubusercontent.com/wiki/justcallmekoko/Marauder-CardputerZero/images/launcher.png)
 
-The top bar reports GPS, recording, battery, and time. The bottom strip shows keys for the current screen. Colored key labels distinguish shortcuts from descriptions. `D` usually opens details or refreshes a list; follow the strip for each screen. `P` controls Wi-Fi PCAP recording from supported screens, and the printed `PRSC` key saves a screenshot to the destination chosen under **Device → Files & Storage → Screenshots**.
+The top bar reports GPS, recording, battery, and time. It also shows **UP**, **USB**, **MAP**, or **2+** when background upload, PCAP export, or map jobs run; **Device → Activity** shows progress and the latest result for this app session. The bottom strip shows keys for the current screen. Colored key labels distinguish shortcuts from descriptions. `D` usually opens details or refreshes a list; follow the strip for each screen. `P` controls Wi-Fi PCAP recording from supported screens, and the printed `PRSC` key saves a screenshot to the destination chosen under **Device → Files & Storage → Screenshots**.
 
 ## Prepare the radios
 

@@ -17,6 +17,7 @@ The bottom strip gives shortcuts for the current screen. The **HELP** key opens 
 | Saved captures | `F`/`X` browses, `Enter` shows file details, `E` exports one file, `A` exports all, `Del` asks to delete, `P` starts or stops Wi-Fi PCAP recording. On the USB drive picker, `O` cycles Skip/Rename/Replace; `Esc` cancels an active export. |
 | Wardrive logs | `U` uploads the selected log to WiGLE, `W` to WDGWars, `B` to both, `A` uploads pending logs, `Del` asks to delete. |
 | Offline Maps | `F`/`X` browses packs, `Z`/`C` changes zoom, `Enter` downloads/resumes/selects, `Del` asks to remove a pack. |
+| Device → Activity | View current progress and the latest result for uploads, PCAP exports, and map jobs; `Esc` returns. |
 | System Info | `F`/`X` changes page, `D` shows details or summary, `C`/`Enter` refreshes. |
 
-`P` starts or stops **Wi-Fi** PCAP recording from supported screens; a `REC` badge shows when it is active. It does not record Bluetooth advertisements. `PRSC` saves a screenshot. In live Wi-Fi or Bluetooth discovery, `V` saves the current recon inventory. Some keys change meaning with focus or an open dialog; follow the screen's key strip or HELP panel.
+`P` starts or stops **Wi-Fi** PCAP recording from supported screens; a `REC` badge shows when it is active. It does not record Bluetooth advertisements. The top bar shows **UP**, **USB**, **MAP**, or **2+** for background jobs; open **Device → Activity** for details and results. `PRSC` saves a screenshot. In live Wi-Fi or Bluetooth discovery, `V` saves the current recon inventory. Some keys change meaning with focus or an open dialog; follow the screen's key strip or HELP panel.
