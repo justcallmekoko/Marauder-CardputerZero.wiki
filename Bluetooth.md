@@ -10,7 +10,7 @@ Bluetooth has **Discover**, **Monitor**, **Attacks**, and **Setup** tiles. Open 
 
 ![Bluetooth device-type menu](https://raw.githubusercontent.com/wiki/justcallmekoko/Marauder-CardputerZero/images/bluetooth-discover.png)
 
-In the **0.6.84 preview**, a device list with results for the selected controller opens paused. Press `D` to clear that list and start a new scan. An empty list starts collection where the controller is available. Press `I` or **HELP** for the current screen's complete key guide. If a saved USB controller is no longer attached, select an available one under **Bluetooth → Setup → Bluetooth Adapter**.
+A device list with results for the selected controller opens paused. Press `D` to clear that list and start a new scan. An empty list starts collection where the controller is available. Press `I` or **HELP** for the current screen's key guide. If a saved USB controller is no longer attached, select an available one under **Bluetooth → Setup → Bluetooth Adapter**.
 
 Select a device for **Information** or **Fox hunt**. Fox hunt keeps collecting and plots the selected advertiser's signal with a freshness indicator. It cannot derive a physical distance from RSSI. Some devices rotate random addresses, which can split their sightings across entries.
 

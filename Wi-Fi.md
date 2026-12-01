@@ -8,13 +8,13 @@ Wi-Fi groups **Discover**, **Monitor**, **Attacks**, and **Setup**. Select an ad
 
 See [Read discovery results](Reading-Discovery-Results) for what AP, station, vendor, and handshake indicators do and do not establish.
 
-**Access Points** populates as raw frames arrive. Its header shows the tuned channel. In the **0.6.84 preview**, an existing list opens without restarting collection; an empty list starts collecting, and `D` clears the list and starts a new scan. Press `I` or the printed **HELP** key for a scrolling guide to every action on the current screen.
+**Access Points** populates as raw frames arrive. Its header shows the tuned channel. An existing list opens without restarting collection; an empty list starts collecting, and `D` clears the list and starts a new scan. Press `I` or the printed **HELP** key for a scrolling guide to the actions on the current screen.
 
-![Censored access point list in the 0.6.84 test build](https://raw.githubusercontent.com/wiki/justcallmekoko/Marauder-CardputerZero/images/ap-list-censor.png)
+![Censored access point list in version 0.6.84](https://raw.githubusercontent.com/wiki/justcallmekoko/Marauder-CardputerZero/images/ap-list-censor.png)
 
-![Access point keyboard guide in the 0.6.84 test build](https://raw.githubusercontent.com/wiki/justcallmekoko/Marauder-CardputerZero/images/ap-key-guide.png)
+![Access point keyboard guide in version 0.6.84](https://raw.githubusercontent.com/wiki/justcallmekoko/Marauder-CardputerZero/images/ap-key-guide.png)
 
-*0.6.84 preview screenshots with Censor display enabled. The visible name prefixes are from nearby networks; no coordinates or full addresses are shown.*
+*Version 0.6.84 screenshots with Censor display enabled. The visible name prefixes are from nearby networks; no coordinates or full addresses are shown.*
 
 Select an AP for Information, **Observed clients**, Traffic filter, passive Fox hunt, and available target actions.
 
@@ -26,7 +26,7 @@ Information includes ESSID, BSSID, channel, vendor when known, RSSI, frame count
 
 ![Advertised AP authentication details](https://raw.githubusercontent.com/wiki/justcallmekoko/Marauder-CardputerZero/images/ap-security-censor.png)
 
-**Stations** includes devices seen sending probe requests, authentication or association requests, or client data, even when no AP association was observed. Its information screen shows the evidence and any observed AP. The AP's client list is based on observed frames; proximity and a few packets cannot prove a live connection. Station RSSI comes from frames that station transmitted. `S` searches, `O` sorts, and `F`/`X` scrolls continuously. In the 0.6.84 preview, a populated station, probe-request, or Pineapple list also opens paused; `D` starts a fresh scan.
+**Stations** includes devices seen sending probe requests, authentication or association requests, or client data, even when no AP association was observed. Its information screen shows the evidence and any observed AP. The AP's client list is based on observed frames; proximity and a few packets cannot prove a live connection. Station RSSI comes from frames that station transmitted. `S` searches, `O` sorts, and `F`/`X` scrolls continuously. A populated station, probe-request, or Pineapple list also opens paused; `D` starts a fresh scan.
 
 **Probe Requests** lists requested SSIDs, including wildcard requests. **Pineapple Detector** lists candidates matching beacon fingerprints or multiple advertised SSIDs. Its clues do not prove that the hardware is a Wi-Fi Pineapple. **Remote ID** is under Location.
 

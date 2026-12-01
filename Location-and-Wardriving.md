@@ -8,13 +8,13 @@ Use **Device → Radio Setup** to enable a detected GPS receiver. **Location →
 
 **Location → Remote ID** detects supported Wi-Fi Beacon/NAN and Bluetooth LE Remote ID broadcasts. Either radio can collect alone. The live list shows aircraft identity, transport, Wi-Fi channel when known, signal, and distance when the Cardputer has a fresh GPS fix. Select an aircraft for Information and passive Fox hunt. The map centers on the Cardputer, shows reported aircraft positions and recent paths, and prompts for GPS when no fix exists. It needs an actual aircraft broadcast; a quiet screen is not evidence that no aircraft is nearby.
 
-In the **0.6.84 preview**, previously detected aircraft remain available when you return to Remote ID; the list does not start a new scan until you press `D`. An empty list starts collection when at least one compatible radio is available. `I` or **HELP** opens the screen's key guide.
+Previously detected aircraft remain available when you return to Remote ID; the list does not start a new scan until you press `D`. An empty list starts collection when at least one compatible radio is available. `I` or **HELP** opens the screen's key guide.
 
 **Offline Maps** lets you choose an installed style and zoom or download an optional world, region, country, US state, or Around GPS tile pack. It shows estimated size and available storage. `Z`/`C` changes zoom, `Enter` downloads or selects, `Esc` pauses a download, and `Delete` asks before removing a pack. Large packs can take many minutes; partial downloads can resume. Tiles are used by Remote ID and the wardrive map. Outside pack coverage, the app reports that no tile is available. With **Censor display On**, tiles and plotted locations are hidden to avoid disclosing the operator's position.
 
 ![Offline map packs with estimated size and free storage](https://raw.githubusercontent.com/wiki/justcallmekoko/Marauder-CardputerZero/images/offline-map-packs.png)
 
-*This 0.6.84 test-build capture shows the pack picker and storage estimate. Censor display is on, so a map view would hide tiles and plotted locations.*
+*This version 0.6.84 capture shows the pack picker and storage estimate. Censor display is on, so a map view would hide tiles and plotted locations.*
 
 ## Wardrive
 
@@ -44,7 +44,7 @@ Press `M` to cycle four views:
 
 ![Wardrive settings: dwell, priority, and adapter participation](https://raw.githubusercontent.com/wiki/justcallmekoko/Marauder-CardputerZero/images/wardrive-settings.png)
 
-*These three screen captures are from the 0.6.84 test build with Censor display enabled. They show channel counts and radio assignments without coordinates or device identifiers.*
+*These three screen captures are from version 0.6.84 with Censor display enabled. They show channel counts and radio assignments without coordinates or device identifiers.*
 
 To upload a completed log, first [set up WiGLE or WDGWars credentials](Wardrive-Upload-Setup), then open **Device → Files & Storage → Wardrive logs**. Uploads are manual and show separate service status. For a missing count or map point, see [Troubleshooting](Troubleshooting).
 

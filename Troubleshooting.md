@@ -8,7 +8,7 @@ Open **WiFi → Setup → WiFi Adapter**, choose the intended interface, and ins
 
 Check the tuned channel on the screen. Raw Frames starts on one channel; `Z`/`C` tunes manually and `H` enables hopping. Ensure list building is on if you expect Raw Frames to populate AP/station/probe lists. A display filter may hide captured frames without changing raw PCAP recording. An AP or station traffic filter stays on the target's relevant channel.
 
-In the 0.6.84 test build, a list that already has results opens without resuming collection. This is expected; press `D` when you want to discard those results and start a fresh scan. Press `I` for the current screen's complete key guide.
+A list that already has results opens without resuming collection. This is expected; press `D` when you want to discard those results and start a fresh scan. Press `I` for the current screen's key guide.
 
 ## Bluetooth takes time to start or shows no devices
 
