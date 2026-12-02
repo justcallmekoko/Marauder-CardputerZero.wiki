@@ -20,6 +20,14 @@ Select a device for **Information** or **Fox hunt**. Fox hunt keeps collecting a
 
 **Monitor → Raw Advertisements** displays a live LE feed with address, name, signal, detector tag, and advertisement bytes available from the received HCI report. `T` opens combinable display filters, `B` toggles bounded list building, and `L` opens the built device list. `F`/`X` scrolls. The app reads passive HCI advertising reports with a restricted helper; BlueZ manages discovery. An extended advertisement may arrive in segments, and this feed does not reassemble those segments into one higher-level message.
 
+### Activity analyzer
+
+**Monitor → Activity Analyzer** graphs received Bluetooth LE advertising reports from the selected controller. The large number is the current report rate per second; the screen also shows total reports, the peak rate since this view opened, and the most recently reported device and RSSI when available. `Enter` pauses or resumes, `D` restarts collection and its total count, and `Esc` returns to the menu. The on-screen graph and peak retain their earlier samples until you leave the view.
+
+![Live Bluetooth activity analyzer](https://raw.githubusercontent.com/wiki/justcallmekoko/Marauder-CardputerZero/images/bluetooth-activity-analyzer.png)
+
+*Live Cardputer capture with Censor display enabled.* The graph counts advertising reports received by that controller. It does not measure all Bluetooth traffic, infer RF airtime usage, or count unique devices.
+
 Bluetooth PCAP recording and arbitrary Bluetooth packet transmission are not part of this collector. The **Attacks** tile retains unavailable future-tool placeholders.
 
 Bluetooth LE Remote ID detection is part of **Location → Remote ID** and may run alongside its Wi-Fi detector. Bluetooth collection in **Wardrive** logs distinct observed devices only when a valid GPS fix is available.

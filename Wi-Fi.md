@@ -30,6 +30,16 @@ Information includes ESSID, BSSID, channel, vendor when known, RSSI, frame count
 
 **Probe Requests** lists requested SSIDs, including wildcard requests. **Pineapple Detector** lists candidates matching beacon fingerprints or multiple advertised SSIDs. Its clues do not prove that the hardware is a Wi-Fi Pineapple. **Remote ID** is under Location.
 
+### Pwnagotchi detector
+
+**Discover → Pwnagotchi** listens for Pwnagotchi-style Wi-Fi beacons with the shared `DE:AD:BE:EF:DE:AD` source address and a status payload. It sweeps the selected monitor-mode adapter's supported channels and adds matching names to a live list. The header shows the channel currently being sampled. Select a result for **Information** (advertised name, version, uptime, pwnd count, deauth policy, channel, RSSI, and beacon count) or **Fox hunt** (a channel-pinned signal view matched by name).
+
+`F`/`X` moves through results, `Enter` opens actions, `Space` pauses or resumes collection, and `D` clears the list for a fresh scan. If results already exist when you reopen the detector, the list opens paused until you restart it. `I` opens the full key guide.
+
+![Pwnagotchi detector listening with no matching beacons](https://raw.githubusercontent.com/wiki/justcallmekoko/Marauder-CardputerZero/images/pwnagotchi-detector-empty.png)
+
+*Cardputer screenshot with Censor display enabled. No matching beacon was present during this capture.* The shared MAC and self-reported status are clues, not proof of device identity or independently verified activity.
+
 ## Monitor
 
 **Raw Frames** displays type, sender, receiver, RSSI when available, tuned channel, and shown/received counts. `Z`/`C` manually changes supported channels; `H` toggles automatic hopping. It starts on one channel. `T` opens display filters, including beacon, probe, deauth/disassoc, EAPOL/PMKID, SAE, data, association, authentication, action, control, Remote ID, and Pineapple. Feed colors match the filter list. `B` toggles AP, station, and probe list building while capture continues; the BUILD badge reports its state. `Enter` opens APs; `D` opens stations. The built lists remain available under Discover during the same app session on the same adapter.
@@ -37,6 +47,16 @@ Information includes ESSID, BSSID, channel, vendor when known, RSSI, frame count
 An AP or station **Traffic filter** pins the relevant channel and shows matching frames with type, sender, receiver, RSSI, channel, and count. An AP ESSID replaces its BSSID in rows when known. `F`/`X` browses recent feed history. This display filter does not change an all-frame PCAP recording.
 
 **Traffic Graph** shows packet rates over time. **Setup → Traffic Source → Monitor** tunes the adapter to a supported channel and adds driver-reported busy airtime where available. `Z`/`C` tunes. **Adapter** source reads interface counters and does not cover every RF channel.
+
+### Channel analyzer and summary
+
+**Monitor → Channel Analyzer** sweeps the selected monitor-mode adapter's supported channels and shows the most recent packet rate and cumulative frame count for each sampled channel. **Monitor → Channel Summary** shows cumulative frames and the beacon, probe, and data breakdown by channel. The highlighted row is the channel currently tuned. `M` switches between the two views, `F`/`X` scrolls the channel rows, `Enter` pauses or resumes, and `D` clears counts and starts a fresh sweep. `I` opens the key guide.
+
+![Live Wi-Fi channel analyzer](https://raw.githubusercontent.com/wiki/justcallmekoko/Marauder-CardputerZero/images/wifi-channel-analyzer.png)
+
+![Live Wi-Fi channel summary](https://raw.githubusercontent.com/wiki/justcallmekoko/Marauder-CardputerZero/images/wifi-channel-summary.png)
+
+*Live Cardputer captures with Censor display enabled.* Rates reflect the time the radio spent on each channel. Counts are observed frames, not a simultaneous measurement of all channels or a measure of airtime utilization. A quiet row can mean no frames were heard during its dwell period.
 
 ## PCAP and device actions
 

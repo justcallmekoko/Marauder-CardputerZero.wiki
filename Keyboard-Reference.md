@@ -11,8 +11,11 @@ The bottom strip gives shortcuts for the current screen. The **HELP** key opens 
 | Radio Setup | `F`/`X` chooses a detected radio, `Enter` enables or disables it, `D` refreshes the inventory. |
 | Wi-Fi adapter picker | `F`/`X` chooses an adapter, `C`/`Enter` selects it, `D` shows details, `M` toggles monitor mode when permitted. |
 | Wi-Fi discovery lists | `F`/`X` scrolls; `Enter` opens a result; `S` searches and `O` sorts where shown. `D` clears the current list and starts a new scan; on AP information, `D` changes the security page. `I` opens the key guide. |
+| Pwnagotchi detector | `F`/`X` browses results and actions; `Enter` opens the selected result or action; `Space` pauses or resumes; `D` clears the list and rescans; `I` opens the key guide. |
+| Wi-Fi channel analyzer and summary | `M` switches views; `F`/`X` scrolls channels; `Enter` pauses or resumes; `D` clears counts and restarts; `I` opens the key guide. |
 | Raw Wi-Fi frames | `Z`/`C` tunes a supported channel, `H` toggles channel hopping, `B` toggles AP/station/probe list building, `T` opens frame filters, `Enter` opens observed APs, `D` opens observed stations. |
 | Bluetooth raw advertisements | `B` toggles list building, `T` opens filters, `L` opens observed devices, `Enter` pauses or opens the selected item according to focus. |
+| Bluetooth activity analyzer | `Enter` pauses or resumes; `D` restarts collection and its total count; `Esc` returns. |
 | Traffic graph | `Z`/`C` tunes the monitor channel. |
 | Remote ID | `F`/`X` selects an aircraft, action, or tab; `Enter` opens its actions. `D` starts a new detection scan and `I` opens the key guide. |
 | Wardrive | `M` cycles Feed, Map, Channels, and Radio blocks. In Radio blocks, `Z`/`C` changes adapter and `F`/`X` pages channel blocks. `Enter` stops or starts a session. |
