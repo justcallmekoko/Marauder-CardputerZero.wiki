@@ -10,6 +10,10 @@ Check the tuned channel on the screen. Raw Frames starts on one channel; `Z`/`C`
 
 A list that already has results opens without resuming collection. This is expected; press `D` when you want to discard those results and start a fresh scan. Press `I` for the current screen's key guide.
 
+## Remote ID does not detect an aircraft
+
+Check that a Wi-Fi adapter is selected and in monitor mode, or that a Bluetooth controller is selected and enabled. Remote ID warns when one transport is unavailable and asks before continuing with the other. Its Wi-Fi scan listens on channel 6 and, on a supported adapter, channel 149. A Beacon broadcast on another channel, an unsupported transport, or a transmitter outside reception range will not appear. The detector shows its current Wi-Fi channel and whether Bluetooth is active. A saved list opens paused; press `D` to start a new scan.
+
 ## Bluetooth takes time to start or shows no devices
 
 Check **Device → Radio Setup** and **Bluetooth → Setup → Bluetooth Adapter**. Discovery needs the selected controller enabled and available. Bluetooth LE advertisers may transmit intermittently or rotate addresses. A device-specific signature filter only shows matching evidence; try Raw Advertisements to inspect the full received feed.

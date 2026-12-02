@@ -8,7 +8,11 @@ Use **Device → Radio Setup** to enable a detected GPS receiver. **Location →
 
 **Location → Remote ID** detects supported Wi-Fi Beacon/NAN and Bluetooth LE Remote ID broadcasts. Either radio can collect alone. The live list shows aircraft identity, transport, Wi-Fi channel when known, signal, and distance when the Cardputer has a fresh GPS fix. Select an aircraft for Information and passive Fox hunt. The map centers on the Cardputer, shows reported aircraft positions and recent paths, and prompts for GPS when no fix exists. It needs an actual aircraft broadcast; a quiet screen is not evidence that no aircraft is nearby.
 
-Previously detected aircraft remain available when you return to Remote ID; the list does not start a new scan until you press `D`. An empty list starts collection when at least one compatible radio is available. `I` or **HELP** opens the screen's key guide.
+For Wi-Fi Remote ID, select an available adapter under **WiFi → Setup → WiFi Adapter** and enable monitor mode. For Bluetooth, choose an enabled controller under **Bluetooth → Setup → Bluetooth Adapter**. Before a fresh scan, Marauder checks both selections. If only one radio is ready, it asks whether to continue with that transport alone. If neither is ready, it directs you to adapter setup. The active Wi-Fi channel and a Wi-Fi/Bluetooth status appear on the detector screen.
+
+The focused Wi-Fi scan listens on channel **6** and, if the selected adapter supports it, channel **149**. It stays on channel 6 for about three seconds and channel 149 for about one second after each tune. A Wi-Fi Beacon Remote ID transmitter on another channel will not appear in this focused scan. Bluetooth collection is independent of the Wi-Fi channel.
+
+Previously detected aircraft remain available when you return to Remote ID; the list does not start a new scan until you press `D`. An empty list starts collection when at least one compatible radio is ready. `D` checks the radios again before restarting. `I` or **HELP** opens the screen's key guide.
 
 **Offline Maps** lets you choose an installed style and zoom or download an optional world, region, country, US state, or Around GPS tile pack. It shows estimated size and available storage. `Z`/`C` changes zoom, `Enter` downloads or selects, `Esc` pauses a download, and `Delete` asks before removing a pack. Large packs can take many minutes; partial downloads can resume. Tiles are used by Remote ID and the wardrive map. Outside pack coverage, the app reports that no tile is available. With **Censor display On**, tiles and plotted locations are hidden to avoid disclosing the operator's position.
 
@@ -23,6 +27,8 @@ Previously detected aircraft remain available when you return to Remote ID; the 
 *Device photo from an earlier build, edited to mask SSIDs and MAC addresses. Current count behavior is described below.*
 
 **Location → Wardrive** starts a session on entry. It visits supported channels using idle monitor-capable Wi-Fi adapters and also discovers Bluetooth devices through an enabled controller. Connected Wi-Fi or hotspot adapters are skipped. A valid GPS fix is required before a device is counted or saved: sightings without a fix are not added to the dedupe set, so they can be recorded later when GPS returns. The on-screen Wi-Fi, Bluetooth, and total counts represent unique saved observations for the session. The CSV count reports geotagged rows in the current log; it is separate from the capped AP recon list.
+
+Choose a Wi-Fi collection adapter and/or an enabled Bluetooth controller before starting. Marauder verifies that an eligible Wi-Fi interface is still present; it can put idle supported adapters into monitor mode for the session and restore them afterward. If only Wi-Fi or Bluetooth is ready, it asks before continuing with that radio alone. GPS is still required to save observations.
 
 Press `M` to cycle four views:
 
