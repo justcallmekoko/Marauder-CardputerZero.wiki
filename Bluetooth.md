@@ -1,5 +1,7 @@
 # Bluetooth
 
+**Bluetooth → Setup → Saved Devices** is currently an unavailable placeholder.
+
 Bluetooth has **Discover**, **Monitor**, **Attacks**, and **Setup** tiles. Open **Setup → Bluetooth Adapter** to choose the internal or USB controller for collection; the choice persists when that controller is found again. **Device → Radio Setup** controls whether it is enabled. Bluetooth discovery can take a moment to start while the controller is prepared.
 
 Collection requires an explicitly selected, enabled controller that is still attached. Marauder shows a setup prompt before starting a collector if the controller is missing, disabled, or unselected; it does not silently switch to a different controller. A previously collected device list remains available for review, but pressing `D` or starting Fox hunt checks the controller again.

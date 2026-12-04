@@ -2,7 +2,7 @@
 
 ## GPS
 
-Use **Device → Radio Setup** to enable a detected GPS receiver. **Location → GPS Status** shows receiver, fix, satellites, and coordinates. The top-bar GPS badge distinguishes Off, Wait, No data, Busy, a fix, or the number of satellites used when supplied. **GPS Track** records positions once per second while a fix is available. Track files are `track_*.csv` under `~/Documents/Marauder/gps` with `utc,latitude,longitude` columns. Disabling GPS or exiting releases the reader.
+Use **Device → Radio Setup** to enable a detected GPS receiver. **Location → GPS Status** shows receiver, fix, satellites, and coordinates. The top-bar GPS badge distinguishes Off, Wait, No data, Busy, a fix, or the number of satellites used when supplied. **GPS Track** records positions once per second while a fix is available. Press `Enter` to start or stop recording; `Esc` stops, saves, and returns. The screen reports the output filename and saved position count while it waits for or receives fixes. Track files are `track_*.csv` under `~/Documents/Marauder/gps` with `utc,latitude,longitude` columns. Disabling GPS or exiting releases the reader.
 
 ## Remote ID
 

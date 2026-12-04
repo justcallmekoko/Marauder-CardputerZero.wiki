@@ -13,17 +13,22 @@ The bottom strip gives shortcuts for the current screen. The **HELP** key opens 
 | Wi-Fi discovery lists | `F`/`X` scrolls; `Enter` opens a result; `S` searches and `O` sorts where shown. `D` clears the current list and starts a new scan; on AP information, `D` changes the security page. `I` opens the key guide. |
 | Pwnagotchi detector | `F`/`X` browses results and actions; `Enter` opens the selected result or action; `Space` pauses or resumes; `D` clears the list and rescans; `I` opens the key guide. |
 | Wi-Fi channel analyzer and summary | `M` switches views; `F`/`X` scrolls channels; `Enter` pauses or resumes; `D` clears counts and restarts; `I` opens the key guide. |
+| Evil Portal setup and live view | `F`/`X` chooses items; `Enter` advances, starts after review, or opens a captured submission; typing edits SSID/password fields; `Backspace` deletes; `Esc` cancels editing, moves back, or stops a live portal. In submission detail, `F`/`X` changes pages. |
 | Raw Wi-Fi frames | `Z`/`C` tunes a supported channel, `H` toggles channel hopping, `B` toggles AP/station/probe list building, `T` opens frame filters, `Enter` opens observed APs, `D` opens observed stations. |
 | Bluetooth raw advertisements | `B` toggles list building, `T` opens filters, `L` opens observed devices, `Enter` pauses or opens the selected item according to focus. |
 | Bluetooth activity analyzer | `Enter` pauses or resumes; `D` restarts collection and its total count; `Esc` returns. |
 | Traffic graph | `Z`/`C` tunes the monitor channel. |
 | Remote ID | `F`/`X` selects an aircraft, action, or tab; `Enter` opens its actions. `D` starts a new detection scan and `I` opens the key guide. |
+| GPS Track | `Enter` starts or stops track recording; `Esc` stops, saves, and returns. |
 | Wardrive | `M` cycles Feed, Map, Channels, and Radio blocks. In Radio blocks, `Z`/`C` changes adapter and `F`/`X` pages channel blocks. `Enter` stops or starts a session. The header shows geofence status and center distance when configured. |
 | Device → Wardrive Settings → Geofences | `F`/`X` chooses a slot or field, `Enter` edits or saves, `M` marks the current GPS position, and `Del` asks to remove a saved fence. While editing latitude or longitude, `S` changes the sign. |
 | Saved captures | `F`/`X` browses, `Enter` shows file details, `E` exports one file, `A` exports all, `Del` asks to delete, `P` starts or stops Wi-Fi PCAP recording. On the USB drive picker, `O` cycles Skip/Rename/Replace; `Esc` cancels an active export. |
 | Wardrive logs | `U` uploads the selected log to WiGLE, `W` to WDGWars, `B` to both, `A` uploads pending logs, `Del` asks to delete. |
+| Portal HTML | `F`/`X` browses; `Enter` opens details or marks a USB file; `I` chooses USB/imports marked files; `A` imports all; `Del` asks to delete a local page; `Esc` cancels an active import or returns. |
+| Portal credentials | `F`/`X` browses captures, submissions, or detail pages; `Enter` opens; `E` exports the selected capture; `Del` asks to delete; `Esc` cancels an active operation or returns. |
 | Device → Offline Maps | `F`/`X` browses packs, `Z`/`C` changes zoom, `Enter` downloads/resumes/selects, `Del` asks to remove a pack. |
 | Device → Activity | View current progress and the latest result for uploads, PCAP exports, and map jobs; `Esc` returns. |
 | System Info | `F`/`X` changes page, `D` shows details or summary, `C`/`Enter` refreshes. |
+| App Updates | `F`/`X` scrolls release notes; `D` checks again; `Enter` opens install confirmation when a newer release is available; `Esc` returns. |
 
 `P` starts or stops **Wi-Fi** PCAP recording from supported screens; a `REC` badge shows when it is active. It does not record Bluetooth advertisements. The top bar shows **UP**, **USB**, **MAP**, or **2+** for background jobs; open **Device → Activity** for details and results. `PRSC` saves a screenshot. In live Wi-Fi or Bluetooth discovery, `V` saves the current recon inventory. Some keys change meaning with focus or an open dialog; follow the screen's key strip or HELP panel.

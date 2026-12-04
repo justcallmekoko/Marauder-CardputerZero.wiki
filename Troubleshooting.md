@@ -33,3 +33,7 @@ Transferred bytes can reach 100% while the service is still answering or process
 ## A PCAP import is missing
 
 Open **Device → Files & Storage → Recon sessions**, press `I`, then `R` if the drive was just inserted. The importer accepts classic `.pcap`, not `.pcapng`, at the drive root or `Marauder/pcap`; files over 4 GiB are not listed. See [Recon sessions and PCAP import](Recon-Sessions-and-PCAP-Import).
+
+## An Evil Portal client joins but no popup appears
+
+Check the live **dev** count. If it increases, the station is associated even if its operating system does not open a captive assistant. Remembered networks can suppress captive probes; forget the network and reconnect, or open a plain-HTTP page manually. Marauder serves common Apple probe paths and CAPPORT discovery, but it cannot force a client that sends no probe to display a popup. If **dev** stays at zero, check the selected adapter, AP channel, and client association. See [Evil Portal](Evil-Portal).

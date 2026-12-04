@@ -23,4 +23,4 @@ Open **Device → Display & Privacy → Censor display** and set it to **On** be
 
 ![Censor display enabled](https://raw.githubusercontent.com/wiki/justcallmekoko/Marauder-CardputerZero/images/censor-on.png)
 
-**Censor applies to the display only.** Saved PCAP and wardrive CSV files retain original identifiers and coordinates. Review files separately before sharing them.
+**Censor applies to the display only.** Saved PCAP and wardrive CSV files retain original identifiers and coordinates. Evil Portal is an explicit exception on screen: captured form values and saved credential records remain plaintext even when censoring is enabled. Review files separately before sharing them.

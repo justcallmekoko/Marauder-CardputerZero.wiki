@@ -24,7 +24,9 @@
 
 ![Wardrive logs with per-service upload states](https://raw.githubusercontent.com/wiki/justcallmekoko/Marauder-CardputerZero/images/wardrive-logs-list.png)
 
-**Portal HTML** is a local file browser and USB importer. Press `I` to choose a drive, browse `.html` files in its root, mark individual files with `Enter`, and import marked files with `I` or all with `A`. Import progress appears on screen; `Esc` cancels. Local files can be inspected or deleted. This manages HTML assets; it does not mean the unavailable Evil Portal attack is implemented.
+**Portal HTML** is a local file browser and USB importer for [Evil Portal](Evil-Portal). Press `I` to choose a drive, browse root-level `.html` or `.htm` files, mark individual files with `Enter`, and import marked files with `I` or all with `A`. Import progress appears on screen; `Esc` cancels. Local files can be inspected or deleted. They are stored under `~/Documents/Marauder/portal` and are not modified when served.
+
+**Portal credentials** lists saved `evil-portal-*.jsonl` captures. Open a file to browse grouped submissions and their HTML filename, client address, and plaintext fields. Press `E` to export one capture to USB `Marauder/credentials`, or `Delete` and confirm to remove it locally. These records remain plaintext even when Censor display is enabled.
 
 Files & Storage also includes screenshot destination, free-space reserve (64 MiB by default), and image cache. Press `PRSC` to save a screenshot. Recording stops at the free-space reserve. Censoring does not rewrite existing files.
 
@@ -46,6 +48,8 @@ Never include API credentials in a screenshot, issue, or wiki page. The saved wa
 
 An upload continues after leaving its screen. In the PCAP export picker, `Esc` cancels the export; on Offline Maps, `Esc` pauses a download. The Activity page reports those outcomes after the job finishes.
 
-## System information
+## System information and app updates
 
 **System Info** provides Summary, System, Interfaces, USB/Peripherals, and Tools pages. It reports detected hardware and installed command-line tools. Their presence does not mean Marauder uses them for raw Wi-Fi frame collection, which has its own C++ capture and parser.
+
+**App Updates** checks the latest published GitHub release, displays release notes, and offers a confirmed install when a newer versioned ARM64 package is available. It does not install short-lived CI artifacts. See [Install and update](Install-and-Update).

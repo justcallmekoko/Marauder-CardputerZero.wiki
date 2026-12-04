@@ -6,6 +6,7 @@
 - [Radio and hardware support](Radio-and-Hardware-Support)
 - [Keyboard reference](Keyboard-Reference)
 - [Wi-Fi](Wi-Fi)
+- [Evil Portal](Evil-Portal)
 - [Bluetooth](Bluetooth)
 - [Location and wardriving](Location-and-Wardriving)
 - [Wardrive upload setup](Wardrive-Upload-Setup)

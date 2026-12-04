@@ -20,6 +20,8 @@ Use **APPLaunch → Marauder** to start the app. The Debian package declares the
 
 ## Update
 
-Exit Marauder, download the newer ARM64 artifact, verify it, and run the same `sudo apt install ./Marauder_*_arm64.deb` command with the new package. Reopen it from APPLaunch. This replaces the installed application package; saved captures, GPS logs, maps, and per-user settings in the user's home directory are outside the package. Keep a backup of important recordings before changing versions.
+For a published release, open **Device → App Updates**. The screen checks the latest GitHub release, displays its release notes, and offers a confirmed install when its version is newer. Keep the Cardputer connected to the internet and powered during installation, then exit and reopen Marauder. Press `D` to check again. The updater uses the versioned ARM64 package attached to a GitHub Release; short-lived CI artifacts are not offered as in-app updates.
+
+For an unpublished test build, exit Marauder, download the newer ARM64 artifact, verify it, and run the same `sudo apt install ./Marauder_*_arm64.deb` command with the new package. Reopen it from APPLaunch. Either method replaces the installed application package; saved captures, GPS logs, portal files, credential captures, maps, and per-user settings in the user's home directory are outside the package. Keep a backup of important recordings before changing versions.
 
 For source builds, the CI package job uses `cmake --workflow --preset cp0-cross-package` and writes the Debian package under `dist/`. See the repository [README](https://github.com/justcallmekoko/Marauder-CardputerZero#cardputer-zero-package) for the build setup.
