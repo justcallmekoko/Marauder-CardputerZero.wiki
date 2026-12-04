@@ -2,11 +2,13 @@
 
 ![Device menu](https://raw.githubusercontent.com/wiki/justcallmekoko/Marauder-CardputerZero/images/device-menu.png)
 
-**Device** is a scrollable, grouped list for hardware, display, storage, accounts, background activity, and system information. `F`/`X` browses, `Enter` opens, and `Esc` returns. Follow the bottom key guide for screen-specific actions.
+**Device** is a scrollable, grouped list for hardware, offline maps, wardriving settings, display, storage, accounts, background activity, and system information. `F`/`X` browses, `Enter` opens, and `Esc` returns. Follow the bottom key guide for screen-specific actions.
 
 ## Hardware, display, and privacy
 
 **Radio Setup** lists Wi-Fi, Bluetooth, and GPS devices with hardware details and enabled state. Refresh with `D` after attaching an adapter. Wi-Fi and Bluetooth adapter selection live under each radio's **Setup** menu. Monitor-mode preferences are remembered, restored to their prior state on exit, and reapplied at launch when the adapter is idle.
+
+**Offline Maps** manages local tile packs for the Remote ID and wardrive maps. **Wardrive Settings** controls channel dwell, priority channels, Wi-Fi adapter participation, and up to ten geofences. See [Location and wardriving](Location-and-Wardriving) for setup and on-screen behavior.
 
 **Display & Privacy** offers battery icon, percentage, or both; brightness; idle dimming; and **Censor display**. The battery indicator changes color with charge. The first key after idle dimming wakes the screen. **Censor display** masks on-screen identifiers and locations, but does not alter saved files.
 

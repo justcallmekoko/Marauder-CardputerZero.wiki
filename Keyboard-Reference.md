@@ -18,10 +18,11 @@ The bottom strip gives shortcuts for the current screen. The **HELP** key opens 
 | Bluetooth activity analyzer | `Enter` pauses or resumes; `D` restarts collection and its total count; `Esc` returns. |
 | Traffic graph | `Z`/`C` tunes the monitor channel. |
 | Remote ID | `F`/`X` selects an aircraft, action, or tab; `Enter` opens its actions. `D` starts a new detection scan and `I` opens the key guide. |
-| Wardrive | `M` cycles Feed, Map, Channels, and Radio blocks. In Radio blocks, `Z`/`C` changes adapter and `F`/`X` pages channel blocks. `Enter` stops or starts a session. |
+| Wardrive | `M` cycles Feed, Map, Channels, and Radio blocks. In Radio blocks, `Z`/`C` changes adapter and `F`/`X` pages channel blocks. `Enter` stops or starts a session. The header shows geofence status and center distance when configured. |
+| Device → Wardrive Settings → Geofences | `F`/`X` chooses a slot or field, `Enter` edits or saves, `M` marks the current GPS position, and `Del` asks to remove a saved fence. While editing latitude or longitude, `S` changes the sign. |
 | Saved captures | `F`/`X` browses, `Enter` shows file details, `E` exports one file, `A` exports all, `Del` asks to delete, `P` starts or stops Wi-Fi PCAP recording. On the USB drive picker, `O` cycles Skip/Rename/Replace; `Esc` cancels an active export. |
 | Wardrive logs | `U` uploads the selected log to WiGLE, `W` to WDGWars, `B` to both, `A` uploads pending logs, `Del` asks to delete. |
-| Offline Maps | `F`/`X` browses packs, `Z`/`C` changes zoom, `Enter` downloads/resumes/selects, `Del` asks to remove a pack. |
+| Device → Offline Maps | `F`/`X` browses packs, `Z`/`C` changes zoom, `Enter` downloads/resumes/selects, `Del` asks to remove a pack. |
 | Device → Activity | View current progress and the latest result for uploads, PCAP exports, and map jobs; `Esc` returns. |
 | System Info | `F`/`X` changes page, `D` shows details or summary, `C`/`Enter` refreshes. |
 

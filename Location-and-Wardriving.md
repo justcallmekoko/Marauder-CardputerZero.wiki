@@ -14,7 +14,9 @@ The focused Wi-Fi scan listens on channel **6** and, if the selected adapter sup
 
 Previously detected aircraft remain available when you return to Remote ID; the list does not start a new scan until you press `D`. An empty list starts collection when at least one compatible radio is ready. `D` checks the radios again before restarting. `I` or **HELP** opens the screen's key guide.
 
-**Offline Maps** lets you choose an installed style and zoom or download an optional world, region, country, US state, or Around GPS tile pack. It shows estimated size and available storage. `Z`/`C` changes zoom, `Enter` downloads or selects, `Esc` pauses a download, and `Delete` asks before removing a pack. Large packs can take many minutes; partial downloads can resume. Tiles are used by Remote ID and the wardrive map. Outside pack coverage, the app reports that no tile is available. With **Censor display On**, tiles and plotted locations are hidden to avoid disclosing the operator's position.
+## Offline maps
+
+**Device → Offline Maps** lets you choose an installed style and zoom or download an optional world, region, country, US state, or Around GPS tile pack. It shows estimated size and available storage. `Z`/`C` changes zoom, `Enter` downloads or selects, `Esc` pauses a download, and `Delete` asks before removing a pack. Large packs can take many minutes; partial downloads can resume. Tiles are used by Remote ID and the wardrive map. Outside pack coverage, the app reports that no tile is available. With **Censor display On**, tiles and plotted locations are hidden to avoid disclosing the operator's position.
 
 ![Offline map packs with estimated size and free storage](https://raw.githubusercontent.com/wiki/justcallmekoko/Marauder-CardputerZero/images/offline-map-packs.png)
 
@@ -46,11 +48,21 @@ Press `M` to cycle four views:
 
    ![Wardrive radio-block assignment on the Cardputer](https://raw.githubusercontent.com/wiki/justcallmekoko/Marauder-CardputerZero/images/wardrive-radio-blocks.png)
 
-`Enter` stops a session; pressing it again starts a new file and resets session counts. `Esc` stops and saves. **Location → Wardrive Settings** controls channel dwell, priority channels, and whether all idle adapters or only the selected adapter participate. With several adapters, supported channels are divided into blocks; priority channels get an extra visit. Temporary monitor sessions are restored when collection stops.
+`Enter` stops a session; pressing it again starts a new file and resets session counts. `Esc` stops and saves. **Device → Wardrive Settings** controls channel dwell, priority channels, and whether all idle adapters or only the selected adapter participate. With several adapters, supported channels are divided into blocks; priority channels get an extra visit. Temporary monitor sessions are restored when collection stops.
 
 ![Wardrive settings: dwell, priority, and adapter participation](https://raw.githubusercontent.com/wiki/justcallmekoko/Marauder-CardputerZero/images/wardrive-settings.png)
 
 *These three screen captures are from version 0.6.84 with Censor display enabled. They show channel counts and radio assignments without coordinates or device identifiers.*
+
+### Geofences
+
+Open **Device → Wardrive Settings → Geofences** to configure up to ten named circular areas. Select an empty slot, then press `M` to mark the Cardputer's current position as its center; this requires a GPS fix. You can also edit the name, latitude, longitude, and radius manually. The radius can be **0.01–10.00 miles**; press `S` while editing latitude or longitude to change its sign. Set **Enabled** to On and select **Save**. `Del` on a saved slot asks before deleting it. Geofences are kept when you close and reopen the app.
+
+![Wardrive geofence slots with Censor display enabled](https://raw.githubusercontent.com/wiki/justcallmekoko/Marauder-CardputerZero/images/wardrive-geofences.png)
+
+During wardriving, the header shows **IN** or **OUT** and the distance to a fence's center in feet or miles. When more than one enabled fence applies, an area you are inside takes precedence; otherwise the nearest enabled fence is shown. **GF GPS WAIT** means a fix is needed to determine your position. Inside an enabled fence, **GF PAUSE** appears and Wi-Fi and Bluetooth sightings, unique counts, map points, and route points are not saved. A device seen there can still be saved if observed again after leaving. Other collection screens are unaffected. Censor display masks fence names and coordinates on screen but does not alter saved wardrive logs.
+
+![Wardrive showing an active geofence and distance to its center](https://raw.githubusercontent.com/wiki/justcallmekoko/Marauder-CardputerZero/images/wardrive-geofence-active.png)
 
 To upload a completed log, first [set up WiGLE or WDGWars credentials](Wardrive-Upload-Setup), then open **Device → Files & Storage → Wardrive logs**. Uploads are manual and show separate service status. For a missing count or map point, see [Troubleshooting](Troubleshooting).
 
