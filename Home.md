@@ -11,6 +11,7 @@ Marauder is a keyboard-driven Wi-Fi, Bluetooth, GPS, and wardriving app for the 
 - [Radio and hardware support](Radio-and-Hardware-Support): what the app detects and what each adapter must support.
 - [Keyboard reference](Keyboard-Reference): shortcuts by screen.
 - [Wi-Fi](Wi-Fi): discovery, capture, PCAP recording, traffic views, and device actions.
+- [Channel Switch Announcement](Channel-Switch-Announcement): target selection, review, transmission limits, and result meaning.
 - [Evil Portal](Evil-Portal): captive AP setup, portal HTML, live clients, and captured submissions.
 - [Bluetooth](Bluetooth): adapter selection, advertisements, filters, and fox hunt.
 - [Location and wardriving](Location-and-Wardriving): GPS, Remote ID, offline maps, and wardrive views.

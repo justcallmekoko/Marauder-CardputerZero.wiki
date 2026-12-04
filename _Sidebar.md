@@ -6,6 +6,7 @@
 - [Radio and hardware support](Radio-and-Hardware-Support)
 - [Keyboard reference](Keyboard-Reference)
 - [Wi-Fi](Wi-Fi)
+- [Channel Switch Announcement](Channel-Switch-Announcement)
 - [Evil Portal](Evil-Portal)
 - [Bluetooth](Bluetooth)
 - [Location and wardriving](Location-and-Wardriving)
