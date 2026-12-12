@@ -39,4 +39,3 @@ Bluetooth PCAP recording is not part of the passive collector. **Attacks** has b
 These tools do not provide a general Bluetooth frame crafting interface. The Apple Juice controller requirement differs from the enabled-controller requirement for passive discovery.
 
 Bluetooth LE Remote ID detection is part of **Location → Remote ID** and may run alongside its Wi-Fi detector. Bluetooth collection in **Wardrive** logs distinct observed devices only when a valid GPS fix is available.
-
