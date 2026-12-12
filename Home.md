@@ -7,7 +7,7 @@ Marauder is a keyboard-driven Wi-Fi, Bluetooth, GPS, and wardriving app for the 
 ## Start here
 
 - [Getting started](Getting-Started): keyboard, status bar, radio setup, and privacy.
-- [Install and update](Install-and-Update): install CI packages or use the in-app published-release updater.
+- [Install and update](Install-and-Update): install a GitHub Release package or use the in-app updater.
 - [Radio and hardware support](Radio-and-Hardware-Support): what the app detects and what each adapter must support.
 - [Keyboard reference](Keyboard-Reference): shortcuts by screen.
 - [Wi-Fi](Wi-Fi): discovery, capture, PCAP recording, traffic views, and device actions.

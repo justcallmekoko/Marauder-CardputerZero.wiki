@@ -1,12 +1,11 @@
 # Install and update
 
-These instructions cover the ARM64 **test package** for Cardputer Zero. Once Marauder appears in the CardputerZero AppStore, install or update it there. The repository's prepared Store manifest does not mean a listing is live. The Cardputer needs its normal network connection to install any missing Debian dependencies.
+These instructions cover the ARM64 Marauder package for Cardputer Zero. The first public package is available from [GitHub Releases](https://github.com/justcallmekoko/Marauder-CardputerZero/releases/latest). Once Marauder appears in the CardputerZero AppStore, install or update it there as another option. The Cardputer needs its normal network connection to install any missing Debian dependencies.
 
 ## Get the package
 
-1. Open the repository's [CI runs](https://github.com/justcallmekoko/Marauder-CardputerZero/actions/workflows/ci.yml). Choose a successful run for the commit you want. A maintainer can also run **CI** manually on the desired branch.
-2. Download the `marauder-cardputerzero-arm64-<commit>` artifact from its **arm64-package** job. GitHub retains these test artifacts for 14 days. Extract the archive to obtain `Marauder_<version>_rev1_arm64.deb` and its `.sha256` file.
-3. Check the download before copying it. For example, run `sha256sum Marauder_*_arm64.deb` and compare the digest with the adjacent `.sha256` file. The checksum file may name the package with a `dist/` prefix. `dpkg-deb -f Marauder_*_arm64.deb Architecture` should report `arm64`.
+1. Open the [latest release](https://github.com/justcallmekoko/Marauder-CardputerZero/releases/latest) and download `Marauder_<version>_rev1_arm64.deb` and its adjacent `.sha256` file from **Assets**. Development builds are also available as short-lived artifacts from [CI runs](https://github.com/justcallmekoko/Marauder-CardputerZero/actions/workflows/ci.yml).
+2. Check the download before copying it. For example, run `sha256sum Marauder_*_arm64.deb` and compare the digest with the adjacent `.sha256` file. The checksum file may name the package with a `dist/` prefix. `dpkg-deb -f Marauder_*_arm64.deb Architecture` should report `arm64`.
 
 ## Install on the Cardputer
 
