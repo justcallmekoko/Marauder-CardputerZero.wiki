@@ -1,6 +1,6 @@
 # Marauder for Cardputer Zero
 
-Marauder is a keyboard-driven Wi-Fi, Bluetooth, GPS, and wardriving app for the Cardputer Zero. This guide covers the current main branch. The retained-list and contextual-key-guide controls shown in the 0.6.84 screenshots were added in [PR #22](https://github.com/justcallmekoko/Marauder-CardputerZero/pull/22).
+Marauder is a keyboard-driven Wi-Fi, Bluetooth, GPS, and wardriving app for the Cardputer Zero. This guide covers the current main branch. Some screenshots were captured on earlier builds; follow the written controls where a screen has changed.
 
 ![Four-tile Marauder launcher](https://raw.githubusercontent.com/wiki/justcallmekoko/Marauder-CardputerZero/images/launcher.png)
 
@@ -24,4 +24,4 @@ Marauder is a keyboard-driven Wi-Fi, Bluetooth, GPS, and wardriving app for the 
 - [Troubleshooting](Troubleshooting): common setup and collection problems.
 - [About and licensing](About-and-Licensing): project, owner, and third-party notices.
 
-The app is still in development. A detected fingerprint is a clue, not proof of a device's identity. Captured PCAPs and GPS logs contain original data even when the screen is censored. Use radio tools only where you are authorized to test.
+A detected fingerprint is a clue, not proof of a device's identity. Captured PCAPs and GPS logs contain original data even when the screen is censored. Use radio tools only where you are authorized to test.

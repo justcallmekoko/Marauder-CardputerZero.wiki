@@ -1,6 +1,6 @@
 # Install and update
 
-These instructions cover the ARM64 **test package** for Cardputer Zero. The repository has a prepared app-store manifest, but this page does not imply that an app-store listing is live. The Cardputer needs its normal network connection to install any missing Debian dependencies.
+These instructions cover the ARM64 **test package** for Cardputer Zero. Once Marauder appears in the CardputerZero AppStore, install or update it there. The repository's prepared Store manifest does not mean a listing is live. The Cardputer needs its normal network connection to install any missing Debian dependencies.
 
 ## Get the package
 
@@ -24,4 +24,6 @@ For a published release, open **Device → App Updates**. The screen checks the 
 
 For an unpublished test build, exit Marauder, download the newer ARM64 artifact, verify it, and run the same `sudo apt install ./Marauder_*_arm64.deb` command with the new package. Reopen it from APPLaunch. Either method replaces the installed application package; saved captures, GPS logs, portal files, credential captures, maps, and per-user settings in the user's home directory are outside the package. Keep a backup of important recordings before changing versions.
 
-For source builds, the CI package job uses `cmake --workflow --preset cp0-cross-package` and writes the Debian package under `dist/`. See the repository [README](https://github.com/justcallmekoko/Marauder-CardputerZero#cardputer-zero-package) for the build setup.
+The CardputerZero AppStore and Marauder's in-app updater are separate: the Store installs its approved package, while **App Updates** checks versioned packages in this repository's GitHub Releases. A Store submission alone does not create a GitHub release.
+
+For source builds, the CI package job uses `cmake --workflow --preset cp0-cross-package` and writes the Debian package under `dist/`. See the repository [build instructions](https://github.com/justcallmekoko/Marauder-CardputerZero#build-from-source) for the setup.
