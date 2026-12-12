@@ -18,6 +18,14 @@ Check that a Wi-Fi adapter is selected and in monitor mode, or that a Bluetooth 
 
 Check **Device → Radio Setup** and **Bluetooth → Setup → Bluetooth Adapter**. Discovery needs the selected controller enabled and available. Bluetooth LE advertisers may transmit intermittently or rotate addresses. A device-specific signature filter only shows matching evidence; try Raw Advertisements to inspect the full received feed.
 
+## Apple Juice will not arm or start
+
+Select the intended dedicated controller under **Bluetooth → Setup → Bluetooth Adapter**, then leave it powered **off** under **Device → Radio Setup**. The raw-HCI helper cannot claim a controller still used by BlueZ discovery or an active connection. Opening the review page is inert; press `Enter` twice to arm and start. During a run, the screen shows rotation progress and the current payload. After stopping, wait for the controller-restored state before using Bluetooth discovery again. See [Bluetooth](Bluetooth).
+
+## Cluster nodes do not appear
+
+Choose a dedicated idle, monitor-capable **Core link radio** supporting channel 6 under **Device → Wardrive Settings**, and use a cluster mode other than Local only. Pair each node with the **core link MAC shown in Radio blocks**. Confirm that nodes are powered, within range, on the C5 Wardriver protocol, and use the same encryption setting and shared key as the Cardputer. A Wi-Fi connection on the proposed core link adapter prevents it from staying on the fixed communication channel. See [Cluster wardriving](Cluster-Wardriving).
+
 ## Wardrive shows devices but saves few or none
 
 The counters and CSV include only distinct observations made while GPS has a valid fix and a row was saved. A device seen before a fix is deliberately not counted or deduplicated, so it can be logged when seen again with a fix. Check **Location → GPS Status**. The 512-entry AP recon display limit does not cap wardrive logs.

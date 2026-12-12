@@ -50,6 +50,8 @@ Press `M` to cycle four views:
 
 `Enter` stops a session; pressing it again starts a new file and resets session counts. `Esc` stops and saves. **Device → Wardrive Settings** controls channel dwell, priority channels, and whether all idle adapters or only the selected adapter participate. With several adapters, supported channels are divided into blocks; priority channels get an extra visit. Temporary monitor sessions are restored when collection stops.
 
+The same settings menu also controls **cluster mode**, the dedicated channel-6 core link radio, and optional C5 encryption. In **Auto + local**, nodes and the Cardputer's available collection radios contribute to one wardrive session. **Local only** excludes nodes; **Nodes only** reserves the core link without local Wi-Fi collection blocks. The Radio blocks view shows the core MAC for node pairing and each node's channel assignment. See [Cluster wardriving](Cluster-Wardriving) for setup and how node observations reach the counters and CSV.
+
 ![Wardrive settings: dwell, priority, and adapter participation](https://raw.githubusercontent.com/wiki/justcallmekoko/Marauder-CardputerZero/images/wardrive-settings.png)
 
 *These three screen captures are from version 0.6.84 with Censor display enabled. They show channel counts and radio assignments without coordinates or device identifiers.*

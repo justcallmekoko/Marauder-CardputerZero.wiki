@@ -8,7 +8,7 @@
 
 **Radio Setup** lists Wi-Fi, Bluetooth, and GPS devices with hardware details and enabled state. Refresh with `D` after attaching an adapter. Wi-Fi and Bluetooth adapter selection live under each radio's **Setup** menu. Monitor-mode preferences are remembered, restored to their prior state on exit, and reapplied at launch when the adapter is idle.
 
-**Offline Maps** manages local tile packs for the Remote ID and wardrive maps. **Wardrive Settings** controls channel dwell, priority channels, Wi-Fi adapter participation, and up to ten geofences. See [Location and wardriving](Location-and-Wardriving) for setup and on-screen behavior.
+**Offline Maps** manages local tile packs for the Remote ID and wardrive maps. **Wardrive Settings** controls channel dwell, priority channels, Wi-Fi adapter participation, cluster mode and core link, optional C5 encryption, and up to ten geofences. See [Location and wardriving](Location-and-Wardriving) and [Cluster wardriving](Cluster-Wardriving) for setup and on-screen behavior.
 
 **Display & Privacy** offers battery icon, percentage, or both; brightness; idle dimming; and **Censor display**. The battery indicator changes color with charge. The first key after idle dimming wakes the screen. **Censor display** masks on-screen identifiers and locations, but does not alter saved files.
 
@@ -18,7 +18,7 @@
 
 ![Files and Storage menu](https://raw.githubusercontent.com/wiki/justcallmekoko/Marauder-CardputerZero/images/files-menu.png)
 
-**Saved captures** lists PCAP filename, size, and date. Press `E` to export one file or `A` to export all files to an attached USB drive's `Marauder/pcap` folder. On the drive picker, `O` cycles the same-name rule: **Skip** (default), **Rename** with a numbered suffix, or **Replace**. The screen shows completed files and copied bytes; `Esc` cancels. Stop recording before exporting. Press `Delete` and confirm to remove a capture. **Recon sessions** stores saved AP, station, probe, and Bluetooth inventories and can [import Wi-Fi PCAP from USB](Recon-Sessions-and-PCAP-Import).
+**Saved captures** opens category lists for Handshakes, AP, Station, Raw, or All captures, then shows each PCAP's filename, size, and date. The Handshakes category counts complete captures; file badges distinguish Complete from unconfirmed or unverified results. See [Capture handshakes](Handshake-Capture). Press `E` to export one file or `A` to export all files to an attached USB drive's `Marauder/pcap` folder. On the drive picker, `O` cycles the same-name rule: **Skip** (default), **Rename** with a numbered suffix, or **Replace**. The screen shows completed files and copied bytes; `Esc` cancels. Stop recording before exporting. Press `Delete` and confirm to remove a capture. **Recon sessions** stores saved AP, station, probe, and Bluetooth inventories and can [import Wi-Fi PCAP from USB](Recon-Sessions-and-PCAP-Import).
 
 **Wardrive logs** lists CSV files and separate WiGLE and WDGWars upload states. `U` uploads the selected file to WiGLE, `W` to WDGWars, `B` to both, and `A` sends pending destinations across saved logs. Upload screens show file or batch progress. **Sent 100%** means bytes have been transferred; the app may still await a server response. **Uploaded** means confirmed; **Queued** means WDGWars processing was not yet confirmed. Deletion asks for confirmation.
 
