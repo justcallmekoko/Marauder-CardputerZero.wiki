@@ -32,10 +32,18 @@ Select a device for **Information** or **Fox hunt**. Fox hunt keeps collecting a
 
 Bluetooth PCAP recording is not part of the passive collector. **Attacks** has bounded active tools as well as an unavailable **Spoofing tools** placeholder:
 
+![Bluetooth advertisement tools on the Cardputer](https://raw.githubusercontent.com/wiki/justcallmekoko/Marauder-CardputerZero/images/bluetooth-advertisement-tools.png)
+
+*Cardputer screenshot of the Bluetooth advertisement tools menu. Opening either tool does not transmit.*
+
 - **Advertisement tools → Swift Pair** registers a single Swift Pair-style LE advertisement through the selected, enabled controller. The review screen requires two `Enter` presses before it starts; `Enter` or `Esc` stops it. The displayed name comes from the generated advertisement, not a discovered device.
-- **Advertisement tools → Apple Juice** rotates a fixed set of Apple-style LE advertising payloads through the restricted raw-HCI helper. Select a dedicated controller in **Bluetooth → Setup → Bluetooth Adapter** and leave it **powered off** in Radio Setup so the helper can claim it; a controller being used for discovery or a connection is not eligible. Opening the review screen does not transmit. Press `Enter` to arm and again to start. It runs at most 30 one-second rotations with a 60-second safety limit. `Enter` or `Esc` stops early and the helper restores the controller. A completed rotation reports local transmission, not that a nearby phone displayed a prompt. The [0.6.114 test build](https://github.com/justcallmekoko/Marauder-CardputerZero/pull/46) adds a rotation, payload, temporary-address, and restoration display using the same Marauder font as the rest of the app; that visual change is pending merge.
+- **Advertisement tools → Apple Juice** rotates a fixed set of Apple-style LE advertising payloads through the restricted raw-HCI helper. Select a dedicated controller in **Bluetooth → Setup → Bluetooth Adapter** and leave it **powered off** in Radio Setup so the helper can claim it; a controller being used for discovery or a connection is not eligible. Opening the review screen does not transmit. Press `Enter` to arm and again to start. The live screen shows rotation count, current payload, temporary address, progress, and controller restoration using the same Marauder font as the rest of the app. It runs at most 30 one-second rotations with a 60-second safety limit. `Enter` or `Esc` stops early and the helper restores the controller. A completed rotation reports local transmission, not that a nearby phone displayed a prompt.
 - **Find My Sound** is a targeted request on a freshly observed compatible Find My device. Select a Find My result and review the target before starting. The app rescans for a current address because these devices may rotate addresses. A reported accepted request does not guarantee the device played sound; the screen distinguishes accepted, uncertain, cleanup, and error outcomes.
 
 These tools do not provide a general Bluetooth frame crafting interface. The Apple Juice controller requirement differs from the enabled-controller requirement for passive discovery.
+
+![Apple Juice review screen with Marauder font](https://raw.githubusercontent.com/wiki/justcallmekoko/Marauder-CardputerZero/images/apple-juice-review.png)
+
+*Cardputer screenshot of the nontransmitting review state. The selected adapter was unavailable during this capture, so the screen explains why it cannot start. An active session fills the rotation and payload fields as progress arrives.*
 
 Bluetooth LE Remote ID detection is part of **Location → Remote ID** and may run alongside its Wi-Fi detector. Bluetooth collection in **Wardrive** logs distinct observed devices only when a valid GPS fix is available.

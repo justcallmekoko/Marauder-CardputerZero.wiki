@@ -10,7 +10,7 @@
 
 **Offline Maps** manages local tile packs for the Remote ID and wardrive maps. **Wardrive Settings** controls channel dwell, priority channels, Wi-Fi adapter participation, cluster mode and core link, optional C5 encryption, and up to ten geofences. See [Location and wardriving](Location-and-Wardriving) and [Cluster wardriving](Cluster-Wardriving) for setup and on-screen behavior.
 
-The 0.6.112 test build adds a **Smart weighting** toggle under **Channel dwell** for local-only wardriving; see [Location and wardriving](Location-and-Wardriving). It is not yet on the main branch.
+**Channel dwell → Smart weighting** applies to local-only wardriving; see [Location and wardriving](Location-and-Wardriving) for its effect and a screenshot.
 
 **Display & Privacy** offers battery icon, percentage, or both; brightness; idle dimming; and **Censor display**. The battery indicator changes color with charge. The first key after idle dimming wakes the screen. **Censor display** masks on-screen identifiers and locations, but does not alter saved files.
 
