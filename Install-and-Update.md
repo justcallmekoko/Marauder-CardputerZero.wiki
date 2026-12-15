@@ -1,28 +1,27 @@
 # Install and update
 
-These instructions cover the ARM64 Marauder package for Cardputer Zero. The first public package is available from [GitHub Releases](https://github.com/justcallmekoko/Marauder-CardputerZero/releases/latest). Once Marauder appears in the CardputerZero AppStore, install or update it there as another option. The Cardputer needs its normal network connection to install any missing Debian dependencies.
+These instructions cover the ARM64 Marauder package for Cardputer Zero. The Cardputer needs internet access and its normal Debian package sources for any missing dependencies. The [latest GitHub release](https://github.com/justcallmekoko/Marauder-CardputerZero/releases/latest) has the public package; the CardputerZero AppStore is another install and update option after its listing is approved.
 
-## Get the package
+## Install from a terminal on the Cardputer
 
-1. Open the [latest release](https://github.com/justcallmekoko/Marauder-CardputerZero/releases/latest) and download `Marauder_<version>_rev1_arm64.deb` and its adjacent `.sha256` file from **Assets**. Development builds are also available as short-lived artifacts from [CI runs](https://github.com/justcallmekoko/Marauder-CardputerZero/actions/workflows/ci.yml).
-2. Check the download before copying it. For example, run `sha256sum Marauder_*_arm64.deb` and compare the digest with the adjacent `.sha256` file. The checksum file may name the package with a `dist/` prefix. `dpkg-deb -f Marauder_*_arm64.deb Architecture` should report `arm64`.
-
-## Install on the Cardputer
-
-Copy the `.deb` to the Cardputer using a USB drive or SSH. In a terminal on the Cardputer, from the directory containing the file, run:
+Run this single command in a directory where you want the downloads saved. It downloads the latest package and checksum, verifies the package, and installs it with its dependencies:
 
 ```sh
-sudo apt install ./Marauder_*_arm64.deb
+curl -fL -o Marauder_arm64.deb https://github.com/justcallmekoko/Marauder-CardputerZero/releases/latest/download/Marauder_arm64.deb && curl -fL -o Marauder_arm64.deb.sha256 https://github.com/justcallmekoko/Marauder-CardputerZero/releases/latest/download/Marauder_arm64.deb.sha256 && sha256sum -c Marauder_arm64.deb.sha256 && sudo apt install -y ./Marauder_arm64.deb
 ```
 
-Use **APPLaunch → Marauder** to start the app. The Debian package declares the runtime dependencies for Wi-Fi, Bluetooth, GPS, USB storage, and map downloads; `apt` installs missing dependencies from the configured package sources. The package also installs the narrowly scoped radio helpers used for monitor-mode switching and passive Bluetooth capture. A local user must be in the `sudo` group for those helpers.
+Open **APPLaunch → Marauder** after installation. You can remove the two downloaded files afterward.
+
+If you installed version 0.6.116 or earlier, first run `sudo apt remove marauder`, then use the command above. The older package removes its legacy radio permission rule when removed. Captures and settings in your home directory remain available. Version 0.6.117 and later can upgrade directly.
+
+## Manual transfer
+
+The [release Assets](https://github.com/justcallmekoko/Marauder-CardputerZero/releases/latest) also contain a versioned `.deb` and its `.sha256` file. Download both, run `sha256sum -c <checksum-file>` from their directory, and copy the package to the Cardputer by USB or SSH. Run `sudo apt install ./<package-file>.deb` on the Cardputer. Development builds are available as short-lived artifacts from [CI runs](https://github.com/justcallmekoko/Marauder-CardputerZero/actions/workflows/ci.yml).
 
 ## Update
 
-For a published release, open **Device → App Updates**. The screen checks the latest GitHub release, displays its release notes, and offers a confirmed install when its version is newer. Keep the Cardputer connected to the internet and powered during installation, then exit and reopen Marauder. Press `D` to check again. The updater uses the versioned ARM64 package attached to a GitHub Release; short-lived CI artifacts are not offered as in-app updates.
+Open **Device → App Updates** to check the approved AppStore version. When it offers an update, exit Marauder, open AppStore, refresh its catalog, and update there. The screen can show release notes from GitHub or tell you that a GitHub release is awaiting AppStore approval. Press `D` to check again. Marauder does not install packages inside the app.
 
-For an unpublished test build, exit Marauder, download the newer ARM64 artifact, verify it, and run the same `sudo apt install ./Marauder_*_arm64.deb` command with the new package. Reopen it from APPLaunch. Either method replaces the installed application package; saved captures, GPS logs, portal files, credential captures, maps, and per-user settings in the user's home directory are outside the package. Keep a backup of important recordings before changing versions.
-
-The CardputerZero AppStore and Marauder's in-app updater are separate: the Store installs its approved package, while **App Updates** checks versioned packages in this repository's GitHub Releases. A Store submission alone does not create a GitHub release.
+For a newer GitHub release before AppStore approval, exit Marauder and run the one-line command above, or install the verified versioned package manually. Reopen it from APPLaunch. User settings, captures, GPS logs, and maps in the home directory are outside the application package. Keep a backup of important recordings before changing versions.
 
 For source builds, the CI package job uses `cmake --workflow --preset cp0-cross-package` and writes the Debian package under `dist/`. See the repository [build instructions](https://github.com/justcallmekoko/Marauder-CardputerZero#build-from-source) for the setup.
