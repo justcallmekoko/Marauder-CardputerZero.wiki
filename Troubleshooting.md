@@ -1,5 +1,17 @@
 # Troubleshooting
 
+## LAN Toolkit finds no hosts or only a few MAC addresses
+
+Open **LAN Toolkit → Host Discovery** and check the connected interface shown above the methods. Press `C` to choose another local IPv4 link, select at least one available method, then choose **Start discovery**. Hosts may ignore ICMP or the selected TCP probes, and Service Search only lists hosts answering on the chosen ports. A host can answer by IP while its MAC remains unresolved on the selected link. For scan setup, filters, and service checks, see [LAN Toolkit](LAN-Toolkit).
+
+## A LAN port probe looks incomplete
+
+The **All 65535 ports** scope can take much longer than the important-services or first-1024 choices. Watch the checked/total progress. **Refused** means a connection was rejected, **no reply** means no response arrived before the probe limit, and **error** is a local probe failure. `Esc` stops the active probe; the host retains the results checked so far. A service title, banner, or OS guess is an observation, not a confirmed identity.
+
+## Expansion USB shows unavailable or a peripheral is not powered
+
+**Device → Expansion USB** controls the top expansion connector, not the other Cardputer USB ports. If the row shows **Unavailable**, the app could not read that control. In USB mode the app routes HAT_P0/P1 to USB and requests expansion 5 V. A GPS helper or another function can also hold 5 V on while Marauder is open, so the pin-routing state and power state need not change together. The saved choice is reapplied at launch; normal exit restores the hardware state seen before startup. See [Device settings and files](Device-Settings-and-Files).
+
 ## A Wi-Fi collector will not start
 
 Open **WiFi → Setup → WiFi Adapter**, choose the intended interface, and inspect its monitor capability and current mode. Raw-frame discovery and filters need monitor mode. If the adapter carries a live connection or hotspot, use a different idle adapter or confirm that you intend to interrupt that connection. The Traffic Graph's **Adapter** source can read interface counters without monitor mode, but it is not a view of all RF channels.

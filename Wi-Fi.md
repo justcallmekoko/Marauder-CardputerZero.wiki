@@ -42,7 +42,7 @@ Information includes ESSID, BSSID, channel, vendor when known, RSSI, frame count
 
 ## Monitor
 
-**Raw Frames** displays type, sender, receiver, RSSI when available, tuned channel, and shown/received counts. `Z`/`C` manually changes supported channels; `H` toggles automatic hopping. It starts on one channel. `T` opens display filters, including beacon, probe, deauth/disassoc, EAPOL/PMKID, SAE, data, association, authentication, action, control, Remote ID, and Pineapple. Feed colors match the filter list. `B` toggles AP, station, and probe list building while capture continues; the BUILD badge reports its state. `Enter` opens APs; `D` opens stations. The built lists remain available under Discover during the same app session on the same adapter.
+**Raw Frames** displays type, sender, receiver, RSSI when available, tuned channel, and shown/received counts. `Z`/`C` manually changes supported channels; `H` toggles automatic hopping. It starts on one channel. `T` opens display filters with left-aligned selection checkboxes, including beacon, probe, deauth/disassoc, EAPOL/PMKID, SAE, data, association, authentication, action, control, Remote ID, and Pineapple. `Enter` toggles a filter. Feed colors match the filter list. `B` toggles AP, station, and probe list building while capture continues; the BUILD badge reports its state. `Enter` opens APs; `D` opens stations. The built lists remain available under Discover during the same app session on the same adapter.
 
 An AP or station **Traffic filter** pins the relevant channel and shows matching frames with type, sender, receiver, RSSI, channel, and count. An AP ESSID replaces its BSSID in rows when known. `F`/`X` browses recent feed history. This display filter does not change an all-frame PCAP recording.
 

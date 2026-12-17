@@ -1,6 +1,6 @@
 # Getting started
 
-The launcher has **WiFi**, **Bluetooth**, **Location**, and **Device** tiles. Use the printed arrow keys: `Z` left, `C` right, `F` up, and `X` down. `Enter` opens the highlighted item. `Esc` goes back. Menus wrap from last to first. At the launcher, `Esc` asks for confirmation before exit. See the [keyboard reference](Keyboard-Reference) for shortcuts on collection screens.
+The launcher has **WiFi**, **Bluetooth**, **LAN Toolkit**, **Location**, and **Device** entries. Four tiles are visible at a time; move to the fifth with the printed arrow keys: `Z` left, `C` right, `F` up, and `X` down. `Enter` opens the highlighted item. `Esc` goes back. Menus wrap from last to first. At the launcher, `Esc` asks for confirmation before exit. See the [keyboard reference](Keyboard-Reference) for shortcuts on collection screens and the [LAN Toolkit guide](LAN-Toolkit) for connected-network scans.
 
 ![Marauder launcher](https://raw.githubusercontent.com/wiki/justcallmekoko/Marauder-CardputerZero/images/launcher.png)
 
@@ -8,7 +8,7 @@ The top bar reports GPS, recording, battery, and time. It also shows **UP**, **U
 
 ## Prepare the radios
 
-1. Open **Device → Radio Setup** for Wi-Fi, Bluetooth, and GPS hardware. `F`/`X` browses; `Enter` toggles the highlighted device; `D` refreshes after plugging in hardware.
+1. Open **Device → Radio Setup** for Wi-Fi, Bluetooth, and GPS hardware. `F`/`X` browses; `Enter` toggles the highlighted device. The inventory refreshes every four seconds while this page is open; `D` refreshes immediately after plugging in hardware.
 2. Open **WiFi → Setup → WiFi Adapter** to choose the interface for Wi-Fi collection. An asterisk marks the selected interface. `D` opens its driver, bus, PHY, bands, monitor support, and current mode details. Use `M` in the adapter list to switch an idle, supported adapter into or out of monitor mode.
 3. For raw Wi-Fi collection, switch an **idle, monitor-capable** adapter into monitor mode in adapter setup. The app warns before using an adapter with a live connection or hotspot.
 4. Open **Bluetooth → Setup → Bluetooth Adapter** to choose the controller for Bluetooth collection. The choice is remembered when that controller is detected again.

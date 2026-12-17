@@ -20,7 +20,7 @@ Select a device for **Information** or **Fox hunt**. Fox hunt keeps collecting a
 
 ## Raw advertisements
 
-**Monitor → Raw Advertisements** displays a live LE feed with address, name, signal, detector tag, and advertisement bytes available from the received HCI report. `T` opens combinable display filters, `B` toggles bounded list building, and `L` opens the built device list. `F`/`X` scrolls. The app reads passive HCI advertising reports with a restricted helper; BlueZ manages discovery. An extended advertisement may arrive in segments, and this feed does not reassemble those segments into one higher-level message.
+**Monitor → Raw Advertisements** displays a live LE feed with address, name, signal, detector tag, and advertisement bytes available from the received HCI report. `T` opens combinable display filters with left-aligned checkboxes; `Enter` toggles a filter. `B` toggles bounded list building, and `L` opens the built device list. `F`/`X` scrolls. The app reads passive HCI advertising reports with a restricted helper; BlueZ manages discovery. An extended advertisement may arrive in segments, and this feed does not reassemble those segments into one higher-level message.
 
 ### Activity analyzer
 

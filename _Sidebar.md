@@ -6,6 +6,7 @@
 - [Radio and hardware support](Radio-and-Hardware-Support)
 - [Keyboard reference](Keyboard-Reference)
 - [Wi-Fi](Wi-Fi)
+- [LAN Toolkit](LAN-Toolkit)
 - [Channel Switch Announcement](Channel-Switch-Announcement)
 - [Capture handshakes](Handshake-Capture)
 - [Evil Portal](Evil-Portal)

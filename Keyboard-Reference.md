@@ -6,9 +6,14 @@ The bottom strip gives shortcuts for the current screen. The **HELP** key opens 
 
 | Screen | Keys |
 | --- | --- |
-| Four-tile menus | `F`/`X` and `Z`/`C` move between tiles; `Enter` opens. |
+| Tile menus | `F`/`X` and `Z`/`C` move between tiles, including entries outside the four visible slots; `Enter` opens. |
 | List menus | `F`/`X` scroll; `Enter` opens or changes the selected item. |
 | Radio Setup | `F`/`X` chooses a detected radio, `Enter` enables or disables it, `D` refreshes the inventory. |
+| LAN Host Discovery setup | `F`/`X` chooses ARP neighbor, ICMP echo, TCP services, or Start discovery; `Enter` checks a method or starts the scan; `C` changes the connected link. |
+| LAN Service Search setup | `F`/`X` chooses important services or custom ports; `Enter` starts the search or opens the editor; `C` changes the connected link. |
+| LAN host or service results | `F`/`X` browses hosts; `Enter` opens host actions; `S` opens counted filters; `D` starts a new setup. `Esc` stops a running scan and leaves the screen. |
+| LAN port editor and results | Type TCP ports separated by `Sym+V` commas; `Backspace` edits and `Enter` starts. In open ports, `F`/`X` browses and `Enter` inspects a service; `Esc` stops an active probe or returns. |
+| LAN host filters and details | `F`/`X` browses filter values, evidence, or detail lines; `Enter` applies a filter or retries a service/name check where shown; `Esc` returns. |
 | Wi-Fi adapter picker | `F`/`X` chooses an adapter, `C`/`Enter` selects it, `D` shows details, `M` toggles monitor mode when permitted. |
 | Wi-Fi discovery lists | `F`/`X` scrolls; `Enter` opens a result; `S` searches and `O` sorts where shown. `D` clears the current list and starts a new scan; on AP information, `D` changes the security page. `I` opens the key guide. |
 | Pwnagotchi detector | `F`/`X` browses results and actions; `Enter` opens the selected result or action; `Space` pauses or resumes; `D` clears the list and rescans; `I` opens the key guide. |
@@ -30,8 +35,9 @@ The bottom strip gives shortcuts for the current screen. The **HELP** key opens 
 | Portal HTML | `F`/`X` browses; `Enter` opens details or marks a USB file; `I` chooses USB/imports marked files; `A` imports all; `Del` asks to delete a local page; `Esc` cancels an active import or returns. |
 | Portal credentials | `F`/`X` browses captures, submissions, or detail pages; `Enter` opens; `E` exports the selected capture; `Del` asks to delete; `Esc` cancels an active operation or returns. |
 | Device → Offline Maps | `F`/`X` browses packs, `Z`/`C` changes zoom, `Enter` downloads/resumes/selects, `Del` asks to remove a pack. |
+| Device → Expansion USB | `Enter` changes the top expansion connector between GPIO and USB routing; the row shows its live state. |
 | Device → Activity | View current progress and the latest result for uploads, PCAP exports, and map jobs; `Esc` returns. |
 | System Info | `F`/`X` changes page, `D` shows details or summary, `C`/`Enter` refreshes. |
-| App Updates | `F`/`X` scrolls release notes; `D` checks again; `Enter` opens install confirmation when a newer release is available; `Esc` returns. |
+| App Updates | `F`/`X` scrolls release notes; `D` checks again; `Esc` returns. Install an available update in AppStore after exiting Marauder. |
 
 `P` starts or stops **Wi-Fi** PCAP recording from supported screens; a `REC` badge shows when it is active. It does not record Bluetooth advertisements. The top bar shows **UP**, **USB**, **MAP**, or **2+** for background jobs; open **Device → Activity** for details and results. `PRSC` saves a screenshot. In live Wi-Fi or Bluetooth discovery, `V` saves the current recon inventory. Some keys change meaning with focus or an open dialog; follow the screen's key strip or HELP panel.
