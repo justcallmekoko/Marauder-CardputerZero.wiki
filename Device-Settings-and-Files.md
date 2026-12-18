@@ -16,6 +16,8 @@
 
 **Channel dwell → Smart weighting** applies to local-only wardriving; see [Location and wardriving](Location-and-Wardriving) for its effect and a screenshot.
 
+**C5 Wardriver Flash** downloads and verifies supported C5 Wardriver release images, keeps a copy for offline use, and installs over a connected USB serial port. The full install erases the C5; the app-only mode requires a matching partition layout. See [Flash a C5 Wardriver](C5-Wardriver-Flashing) before choosing a mode.
+
 **Display & Privacy** offers battery icon, percentage, or both; brightness; idle dimming; and **Censor display**. The battery indicator changes color with charge. The first key after idle dimming wakes the screen. **Censor display** masks on-screen identifiers and locations, but does not alter saved files.
 
 ![Censor display On](https://raw.githubusercontent.com/wiki/justcallmekoko/Marauder-CardputerZero/images/censor-on.png)
@@ -25,6 +27,10 @@
 ![Files and Storage menu](https://raw.githubusercontent.com/wiki/justcallmekoko/Marauder-CardputerZero/images/files-menu.png)
 
 **Saved captures** opens category lists for Handshakes, AP, Station, Raw, or All captures, then shows each PCAP's filename, size, and date. The Handshakes category counts complete captures; file badges distinguish Complete from unconfirmed or unverified results. See [Capture handshakes](Handshake-Capture). Press `E` to export one file or `A` to export all files to an attached USB drive's `Marauder/pcap` folder. On the drive picker, `O` cycles the same-name rule: **Skip** (default), **Rename** with a numbered suffix, or **Replace**. The screen shows completed files and copied bytes; `Esc` cancels. Stop recording before exporting. Press `Delete` and confirm to remove a capture. **Recon sessions** stores saved AP, station, probe, and Bluetooth inventories and can [import Wi-Fi PCAP from USB](Recon-Sessions-and-PCAP-Import).
+
+**LAN sessions** lists saved host-discovery and service-search evidence with date, size, host count, and a **PARTIAL** marker when a scan was incomplete. `Enter` opens the recorded hosts offline, without starting a scan; `E` exports the file to USB `Marauder/lan`. The same list is available under **LAN Toolkit → Saved sessions**. See [LAN Toolkit](LAN-Toolkit).
+
+**Bluetooth evidence** lists timestamped `.ble.jsonl` advertising-report captures. `Enter` shows file information, `E` exports one to USB `Marauder/bluetooth`, and `R` refreshes the list. These are HCI reports, not Bluetooth PCAPs. Start or stop recording with `R` in **Bluetooth → Monitor → Raw Advertisements**; the recording includes reports hidden by a display filter. See [Bluetooth](Bluetooth).
 
 **Wardrive logs** lists CSV files and separate WiGLE and WDGWars upload states. `U` uploads the selected file to WiGLE, `W` to WDGWars, `B` to both, and `A` sends pending destinations across saved logs. Upload screens show file or batch progress. **Sent 100%** means bytes have been transferred; the app may still await a server response. **Uploaded** means confirmed; **Queued** means WDGWars processing was not yet confirmed. Deletion asks for confirmation.
 

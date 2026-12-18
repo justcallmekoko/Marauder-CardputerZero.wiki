@@ -24,7 +24,7 @@ The active tools have their own guides: [Capture handshakes](Handshake-Capture),
 
 ### LAN Toolkit
 
-[LAN Toolkit](LAN-Toolkit) explains how to choose a connected interface, discover local IPv4 hosts, search TCP services, probe ports, inspect names and service responses, and filter the host list.
+[LAN Toolkit](LAN-Toolkit) explains live LAN announcements, host discovery, TCP and UDP service searches, saved LAN sessions, port probing, and host-list filters.
 
 ### Location and wardriving
 
@@ -32,7 +32,7 @@ The active tools have their own guides: [Capture handshakes](Handshake-Capture),
 
 ### Device and files
 
-[Device settings and files](Device-Settings-and-Files) covers radio and expansion USB controls, display privacy, storage, captures, wardrive logs, accounts, background jobs, and update checks.
+[Device settings and files](Device-Settings-and-Files) covers radio and expansion USB controls, display privacy, storage, captures, wardrive logs, accounts, background jobs, and update checks. [Flash a C5 Wardriver](C5-Wardriver-Flashing) explains how to cache verified C5 firmware and install it over USB serial.
 
 ## Reference and help
 

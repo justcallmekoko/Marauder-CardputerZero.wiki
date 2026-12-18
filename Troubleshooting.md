@@ -8,6 +8,14 @@ Open **LAN Toolkit → Host Discovery** and check the connected interface shown 
 
 The **All 65535 ports** scope can take much longer than the important-services or first-1024 choices. Watch the checked/total progress. **Refused** means a connection was rejected, **no reply** means no response arrived before the probe limit, and **error** is a local probe failure. `Esc` stops the active probe; the host retains the results checked so far. A service title, banner, or OS guess is an observation, not a confirmed identity.
 
+## Live LAN is quiet or UDP Services finds no replies
+
+Check the connected link at the top of the screen; use `C` to change it in UDP setup or while Live LAN is stopped. Live LAN sees broadcasts, multicast, and traffic addressed to that link, not all switched-network traffic. UDP Services only checks DNS 53, NTP 123, and CoAP 5683 on the local IPv4 block. **N** means no reply and is inconclusive; a device may filter the probe or answer on another port. A validated reply appears in the result list. See [LAN Toolkit](LAN-Toolkit).
+
+## A saved LAN or Bluetooth file is missing
+
+Press `V` from LAN host or service results to save that session. For Bluetooth, press `R` in **Raw Advertisements** and check the red REC count before stopping. Browse under **Device → Files & Storage → LAN sessions** or **Bluetooth evidence** and press `R` to refresh. The Bluetooth files are `.ble.jsonl` controller reports, not PCAPs. See [LAN Toolkit](LAN-Toolkit) and [Bluetooth](Bluetooth).
+
 ## Expansion USB shows unavailable or a peripheral is not powered
 
 **Device → Expansion USB** controls the top expansion connector, not the other Cardputer USB ports. If the row shows **Unavailable**, the app could not read that control. In USB mode the app routes HAT_P0/P1 to USB and requests expansion 5 V. A GPS helper or another function can also hold 5 V on while Marauder is open, so the pin-routing state and power state need not change together. The saved choice is reapplied at launch; normal exit restores the hardware state seen before startup. See [Device settings and files](Device-Settings-and-Files).
@@ -37,6 +45,10 @@ Select the intended dedicated controller under **Bluetooth → Setup → Bluetoo
 ## Cluster nodes do not appear
 
 Choose a dedicated idle, monitor-capable **Core link radio** supporting channel 6 under **Device → Wardrive Settings**, and use a cluster mode other than Local only. Pair each node with the **core link MAC shown in Radio blocks**. Confirm that nodes are powered, within range, on the C5 Wardriver protocol, and use the same encryption setting and shared key as the Cardputer. A Wi-Fi connection on the proposed core link adapter prevents it from staying on the fixed communication channel. See [Cluster wardriving](Cluster-Wardriving).
+
+## C5 Wardriver flashing does not start
+
+Check the board choice, USB serial port, and saved verified release under **Device → C5 Wardriver Flash**. Press `R` after plugging in the C5. An app-only install needs a matching partition table; use a full install only after reviewing its erase warning. Keep the USB connection stable through readback verification. See [Flash a C5 Wardriver](C5-Wardriver-Flashing).
 
 ## Wardrive shows devices but saves few or none
 

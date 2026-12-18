@@ -22,6 +22,8 @@ Select a device for **Information** or **Fox hunt**. Fox hunt keeps collecting a
 
 **Monitor → Raw Advertisements** displays a live LE feed with address, name, signal, detector tag, and advertisement bytes available from the received HCI report. `T` opens combinable display filters with left-aligned checkboxes; `Enter` toggles a filter. `B` toggles bounded list building, and `L` opens the built device list. `F`/`X` scrolls. The app reads passive HCI advertising reports with a restricted helper; BlueZ manages discovery. An extended advertisement may arrive in segments, and this feed does not reassemble those segments into one higher-level message.
 
+Press `R` to start or stop **Bluetooth evidence recording**. The red **REC** indicator counts controller reports written to a `.ble.jsonl` file. Each line retains a timestamp, selected adapter, device address and address type, RSSI, and received advertisement data bytes. Display filters do **not** restrict what is recorded. Browse or export these files under **Device → Files & Storage → Bluetooth evidence**; USB export uses `Marauder/bluetooth`. These files are timestamped HCI advertising reports, not complete over-air Bluetooth PCAPs.
+
 ### Activity analyzer
 
 **Monitor → Activity Analyzer** graphs received Bluetooth LE advertising reports from the selected controller. The large number is the current report rate per second; the screen also shows total reports, the peak rate since this view opened, and the most recently reported device and RSSI when available. `Enter` pauses or resumes, `D` restarts collection and its total count, and `Esc` returns to the menu. The on-screen graph and peak retain their earlier samples until you leave the view.

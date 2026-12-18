@@ -7,6 +7,7 @@
 - [Keyboard reference](Keyboard-Reference)
 - [Wi-Fi](Wi-Fi)
 - [LAN Toolkit](LAN-Toolkit)
+- [Flash a C5 Wardriver](C5-Wardriver-Flashing)
 - [Channel Switch Announcement](Channel-Switch-Announcement)
 - [Capture handshakes](Handshake-Capture)
 - [Evil Portal](Evil-Portal)
